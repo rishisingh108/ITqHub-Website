@@ -6,30 +6,32 @@ const testis = [
 
 export default function Testimonials() {
   return (
-    <section style={{ padding: '80px 60px', background: '#f8fafc' }}>
-      <div style={{ textAlign: 'center' }}>
-        <div style={{ display: 'inline-block', background: '#e8f0fe', color: '#1a3c6e', fontSize: '12px', fontWeight: 700, padding: '6px 16px', borderRadius: '20px', letterSpacing: '1px', marginBottom: '16px' }}>STUDENT SUCCESS STORIES</div>
-        <h2 style={{ fontSize: '42px', fontWeight: 800, color: '#0f2044', marginBottom: '14px' }}>What Our Students Say</h2>
-        <p style={{ fontSize: '16px', color: '#64748b', maxWidth: '600px', margin: '0 auto 50px' }}>Real stories from real students who transformed their careers with ITQHub.</p>
-      </div>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: '24px' }}>
-        {testis.map(t => (
-          <div key={t.name} style={{ background: '#fff', border: '1px solid #e2e8f0', borderRadius: '16px', padding: '28px' }}>
-            <div style={{ fontSize: '36px', color: '#1a3c6e', fontFamily: 'Georgia,serif', lineHeight: 1, marginBottom: '14px' }}>"</div>
-            <div style={{ fontSize: '14px', color: '#1e293b', lineHeight: 1.7, fontStyle: 'italic', marginBottom: '18px' }}>{t.text}</div>
-            <div style={{ color: '#f59e0b', marginBottom: '16px', fontSize: '18px' }}>{'★'.repeat(t.stars)}</div>
-            <div style={{ height: '1px', background: '#f1f5f9', marginBottom: '16px' }} />
-            <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-              <div style={{ width: '48px', height: '48px', borderRadius: '50%', background: '#f1f5f9', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '24px' }}>{t.avatar}</div>
-              <div>
-                <div style={{ fontWeight: 700, fontSize: '15px', color: '#0f2044' }}>{t.name}</div>
-                <div style={{ fontSize: '12px', color: '#64748b' }}>{t.role}</div>
+    <section style={{ padding: '60px 24px', background: '#f8fafc' }}>
+      <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
+        <div style={{ textAlign: 'center' }}>
+          <div style={{ display: 'inline-block', background: '#e8f0fe', color: '#1a3c6e', fontSize: '12px', fontWeight: 700, padding: '6px 16px', borderRadius: '20px', marginBottom: '16px' }}>STUDENT SUCCESS STORIES</div>
+          <h2 style={{ fontSize: 'clamp(28px, 5vw, 42px)', fontWeight: 800, color: '#0f2044', marginBottom: '14px' }}>What Our Students Say</h2>
+          <p style={{ fontSize: '16px', color: '#64748b', maxWidth: '600px', margin: '0 auto 40px' }}>Real stories from real students who transformed their careers with ITQHub.</p>
+        </div>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '24px' }}>
+          {testis.map(t => (
+            <div key={t.name} style={{ background: '#fff', border: '1px solid #e2e8f0', borderRadius: '16px', padding: '24px' }}>
+              <div style={{ fontSize: '32px', color: '#1a3c6e', fontFamily: 'Georgia,serif', lineHeight: 1, marginBottom: '12px' }}>"</div>
+              <div style={{ fontSize: '14px', color: '#1e293b', lineHeight: 1.7, fontStyle: 'italic', marginBottom: '16px' }}>{t.text}</div>
+              <div style={{ color: '#f59e0b', marginBottom: '14px', fontSize: '16px' }}>{'★'.repeat(t.stars)}</div>
+              <div style={{ height: '1px', background: '#f1f5f9', marginBottom: '14px' }} />
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                <div style={{ width: '44px', height: '44px', borderRadius: '50%', background: '#f1f5f9', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '22px', flexShrink: 0 }}>{t.avatar}</div>
+                <div style={{ flex: 1 }}>
+                  <div style={{ fontWeight: 700, fontSize: '14px', color: '#0f2044' }}>{t.name}</div>
+                  <div style={{ fontSize: '12px', color: '#64748b' }}>{t.role}</div>
+                </div>
+                <div style={{ background: '#ecfdf5', color: '#10b981', fontWeight: 700, fontSize: '12px', padding: '3px 10px', borderRadius: '10px' }}>{t.salary}</div>
               </div>
-              <div style={{ background: '#ecfdf5', color: '#10b981', fontWeight: 700, fontSize: '13px', padding: '4px 12px', borderRadius: '10px', marginLeft: 'auto' }}>{t.salary}</div>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: '#f8fafc', border: '1px solid #e2e8f0', padding: '5px 10px', borderRadius: '8px', fontSize: '12px', marginTop: '10px' }}>📚 {t.course}</div>
             </div>
-            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: '#f8fafc', border: '1px solid #e2e8f0', padding: '6px 12px', borderRadius: '8px', fontSize: '12px', marginTop: '12px' }}>📚 {t.course}</div>
-          </div>
-        ))}
+          ))}
+        </div>
       </div>
     </section>
   )

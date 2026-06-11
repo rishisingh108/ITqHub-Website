@@ -9,27 +9,29 @@ const features = [
 
 export default function WhyUs() {
   return (
-    <section style={{ padding: '80px 60px', background: '#fff' }}>
-      <div style={{ textAlign: 'center' }}>
-        <div style={{ display: 'inline-block', background: '#e8f0fe', color: '#1a3c6e', fontSize: '12px', fontWeight: 700, padding: '6px 16px', borderRadius: '20px', letterSpacing: '1px', marginBottom: '16px' }}>WHY CHOOSE US</div>
-        <h2 style={{ fontSize: '42px', fontWeight: 800, color: '#0f2044', marginBottom: '14px' }}>What Makes ITQHub Different?</h2>
-        <p style={{ fontSize: '16px', color: '#64748b', maxWidth: '600px', margin: '0 auto 50px', lineHeight: 1.7 }}>We don't just teach — we transform careers with real-world skills, expert mentorship, and guaranteed placement support.</p>
-      </div>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: '20px' }}>
-        {features.map(f => (
-          <div key={f.title} style={{ background: '#fff', border: '1px solid #e2e8f0', borderRadius: '16px', padding: '30px' }}>
-            <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: '#e8f0fe', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '30px', marginBottom: '18px' }}>{f.icon}</div>
-            <div style={{ fontSize: '17px', fontWeight: 700, color: '#0f2044', marginBottom: '10px' }}>{f.title}</div>
-            <div style={{ fontSize: '14px', color: '#64748b', lineHeight: 1.7 }}>{f.desc}</div>
-          </div>
-        ))}
-      </div>
+    <section style={{ padding: '60px 24px', background: '#fff' }}>
+      <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
+        <div style={{ textAlign: 'center' }}>
+          <div style={{ display: 'inline-block', background: '#e8f0fe', color: '#1a3c6e', fontSize: '12px', fontWeight: 700, padding: '6px 16px', borderRadius: '20px', marginBottom: '16px' }}>WHY CHOOSE US</div>
+          <h2 style={{ fontSize: 'clamp(28px, 5vw, 42px)', fontWeight: 800, color: '#0f2044', marginBottom: '14px' }}>What Makes ITQHub Different?</h2>
+          <p style={{ fontSize: '16px', color: '#64748b', maxWidth: '600px', margin: '0 auto 40px', lineHeight: 1.7 }}>We don't just teach — we transform careers with real-world skills, expert mentorship, and guaranteed placement support.</p>
+        </div>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
+          {features.map(f => (
+            <div key={f.title} style={{ background: '#fff', border: '1px solid #e2e8f0', borderRadius: '16px', padding: '24px' }}>
+              <div style={{ width: '52px', height: '52px', borderRadius: '14px', background: '#e8f0fe', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '26px', marginBottom: '16px' }}>{f.icon}</div>
+              <div style={{ fontSize: '16px', fontWeight: 700, color: '#0f2044', marginBottom: '8px' }}>{f.title}</div>
+              <div style={{ fontSize: '14px', color: '#64748b', lineHeight: 1.7 }}>{f.desc}</div>
+            </div>
+          ))}
+        </div>
 
-      {/* Stats Banner */}
-      <div style={{ background: '#1a3c6e', padding: '24px 60px', display: 'flex', justifyContent: 'center', gap: '60px', flexWrap: 'wrap', marginTop: '60px', borderRadius: '16px' }}>
-        {['🎓 5000+ Students Trained', '🤝 200+ Hiring Partners', '🏆 98% Placement Rate', '⭐ 4.8 / 5 Student Rating'].map(s => (
-          <div key={s} style={{ color: '#fff', fontSize: '15px', fontWeight: 600 }}>{s}</div>
-        ))}
+        {/* Stats Banner */}
+        <div style={{ background: '#1a3c6e', padding: '20px 24px', display: 'flex', justifyContent: 'center', gap: '24px', flexWrap: 'wrap', marginTop: '50px', borderRadius: '16px' }}>
+          {['🎓 5000+ Students Trained', '🤝 200+ Hiring Partners', '🏆 98% Placement Rate', '⭐ 4.8 / 5 Student Rating'].map(s => (
+            <div key={s} style={{ color: '#fff', fontSize: '14px', fontWeight: 600 }}>{s}</div>
+          ))}
+        </div>
       </div>
     </section>
   )

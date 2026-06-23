@@ -4,14 +4,18 @@ import Hero from './components/Hero'
 import Stats from './components/Stats'
 import Courses from './components/Courses'
 import WhyUs from './components/WhyUs'
+import Mentors from './components/Mentors'
 import HowItWorks from './components/HowItWorks'
 import Testimonials from './components/Testimonials'
+import Placements from './components/Placements'
 import FAQ from './components/FAQ'
 import CTA from './components/CTA'
 import Footer from './components/Footer'
+import WhatsAppButton from './components/WhatsAppButton'
 import CoursesPage from './pages/CoursesPage'
 import LoginPage from './pages/LoginPage'
 import DemoPage from './pages/DemoPage'
+import EnrollPage from './pages/EnrollPage'
 import ContactPage from './pages/ContactPage'
 import AboutPage from './pages/AboutPage'
 import CourseDetailPage from './pages/CourseDetailPage'
@@ -22,8 +26,10 @@ function Home() {
       <Hero />
       <Stats />
       <Courses />
+      <Mentors />
       <WhyUs />
       <HowItWorks />
+      <Placements />
       <Testimonials />
       <FAQ />
       <CTA />
@@ -38,13 +44,15 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/courses" element={<CoursesPage />} />
-        <Route path="/course/:id" element={<CourseDetailPage />} />
+        <Route path="/courses/:id" element={<CourseDetailPage />} />
         <Route path="/login" element={<LoginPage />} />
         <Route path="/demo" element={<DemoPage />} />
+        <Route path="/enroll" element={<EnrollPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/about" element={<AboutPage />} />
       </Routes>
       <Footer />
+      <WhatsAppButton />
     </BrowserRouter>
   )
 }

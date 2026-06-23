@@ -21,7 +21,6 @@ export default function Courses() {
             <div style={{ position: 'relative', height: '180px', overflow: 'hidden' }}>
               <img src={c.img} alt={c.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
               <div style={{ position: 'absolute', inset: 0, background: 'rgba(0,0,0,0.3)' }} />
-              <span style={{ position: 'absolute', top: '12px', left: '12px', background: '#1a3c6e', color: '#fff', padding: '3px 10px', borderRadius: '6px', fontSize: '11px', fontWeight: 700 }}>{c.off} OFF</span>
               <span style={{ position: 'absolute', top: '12px', right: '12px', background: 'rgba(0,0,0,.6)', color: '#fff', padding: '3px 10px', borderRadius: '6px', fontSize: '11px' }}>{c.mode}</span>
             </div>
 
@@ -39,10 +38,6 @@ export default function Courses() {
                 <span><span style={{ color: '#1a3c6e' }}>★</span> {c.rating}</span>
                 <span>👥 {c.students}</span>
                 <span>⏱ {c.duration}</span>
-              </div>
-              <div style={{ marginBottom: '12px' }}>
-                <span style={{ fontSize: '20px', fontWeight: 800, color: '#0f2044' }}>{c.price}</span>
-                <span style={{ fontSize: '13px', color: '#94a3b8', textDecoration: 'line-through', marginLeft: '6px' }}>{c.oldPrice}</span>
               </div>
               <div style={{ display: 'flex', gap: '8px' }}>
                 <button onClick={() => navigate(`/courses/${c.id}`)} style={{ flex: 1, background: '#fff', color: '#1a3c6e', border: '2px solid #1a3c6e', padding: '9px 4px', borderRadius: '24px', fontWeight: 700, fontSize: '12px', cursor: 'pointer' }}>

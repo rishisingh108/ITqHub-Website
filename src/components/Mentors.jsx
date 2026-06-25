@@ -2,7 +2,7 @@ const mentors = [
   {
     name: 'Rajesh Kumar',
     role: 'Data Science Lead',
-    company: 'Ex-Amazon',
+    company: 'Currently at Amazon',
     exp: '10+ Years',
     avatar: '👨‍💻',
     skills: ['Python', 'ML', 'AI'],
@@ -11,7 +11,7 @@ const mentors = [
   {
     name: 'Priya Sharma',
     role: 'Full Stack Developer',
-    company: 'Ex-TCS',
+    company: 'Currently at TCS',
     exp: '8+ Years',
     avatar: '👩‍💻',
     skills: ['React', 'Node.js', 'MongoDB'],
@@ -20,7 +20,7 @@ const mentors = [
   {
     name: 'Vikram Singh',
     role: 'DevOps Engineer',
-    company: 'Ex-Infosys',
+    company: 'Currently at Infosys',
     exp: '9+ Years',
     avatar: '👨‍🔧',
     skills: ['Docker', 'Kubernetes', 'AWS'],
@@ -29,7 +29,7 @@ const mentors = [
   {
     name: 'Anita Reddy',
     role: 'Salesforce Architect',
-    company: 'Ex-Cognizant',
+    company: 'Currently at Cognizant',
     exp: '11+ Years',
     avatar: '👩‍💼',
     skills: ['Salesforce', 'APEX', 'LWC'],
@@ -38,7 +38,7 @@ const mentors = [
   {
     name: 'Suresh Babu',
     role: 'Java Backend Expert',
-    company: 'Ex-Wipro',
+    company: 'Currently at Wipro',
     exp: '12+ Years',
     avatar: '👨‍🏫',
     skills: ['Java', 'Spring Boot', 'Microservices'],
@@ -47,7 +47,7 @@ const mentors = [
   {
     name: 'Meera Nair',
     role: 'Digital Marketing Head',
-    company: 'Ex-HCL',
+    company: 'Currently at HCL',
     exp: '7+ Years',
     avatar: '👩‍🎨',
     skills: ['SEO', 'Google Ads', 'Analytics'],
@@ -62,7 +62,8 @@ export default function Mentors() {
         <div style={{ textAlign: 'center' }}>
           <div style={{ display: 'inline-block', background: '#e8f0fe', color: '#1a3c6e', fontSize: '12px', fontWeight: 700, padding: '6px 16px', borderRadius: '20px', marginBottom: '16px' }}>OUR MENTORS</div>
           <h2 style={{ fontSize: 'clamp(28px, 5vw, 42px)', fontWeight: 800, color: '#0f2044', marginBottom: '14px' }}>Learn From Industry Experts</h2>
-          <p style={{ fontSize: '16px', color: '#64748b', maxWidth: '600px', margin: '0 auto 40px', lineHeight: 1.7 }}>Our trainers are working professionals from top MNCs with 7-12 years of real-world experience.</p>
+          <p style={{ fontSize: '16px', color: '#64748b', maxWidth: '700px', margin: '0 auto 8px', lineHeight: 1.7 }}>All trainers are currently working professionals from top MNC companies.</p>
+          <p style={{ fontSize: '14px', color: '#64748b', maxWidth: '600px', margin: '0 auto 40px', lineHeight: 1.7 }}>5000+ Working Professionals, Students, and Job Seekers Trained.</p>
         </div>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '20px' }}>
@@ -71,7 +72,6 @@ export default function Mentors() {
               onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-4px)'; e.currentTarget.style.boxShadow = '0 12px 30px rgba(0,0,0,.1)' }}
               onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = '0 2px 8px rgba(0,0,0,.04)' }}>
 
-              {/* Avatar */}
               <div style={{ width: '80px', height: '80px', borderRadius: '50%', background: m.bg, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '40px', margin: '0 auto 16px', border: '3px solid #e2e8f0' }}>
                 {m.avatar}
               </div>
@@ -82,7 +82,6 @@ export default function Mentors() {
                 🏢 {m.company} &nbsp;|&nbsp; ⏱ {m.exp}
               </div>
 
-              {/* Skills */}
               <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '6px' }}>
                 {m.skills.map(s => (
                   <span key={s} style={{ background: '#e8f0fe', color: '#1a3c6e', fontSize: '12px', fontWeight: 600, padding: '4px 10px', borderRadius: '20px' }}>{s}</span>
@@ -92,7 +91,6 @@ export default function Mentors() {
           ))}
         </div>
 
-        {/* Companies */}
         <div style={{ marginTop: '40px', textAlign: 'center' }}>
           <p style={{ fontSize: '13px', color: '#64748b', marginBottom: '16px', textTransform: 'uppercase', letterSpacing: '1px', fontWeight: 600 }}>Our Trainers Come From</p>
           <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '12px' }}>

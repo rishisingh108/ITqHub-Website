@@ -12,6 +12,7 @@ import FAQ from './components/FAQ'
 import CTA from './components/CTA'
 import Footer from './components/Footer'
 import WhatsAppButton from './components/WhatsAppButton'
+import ChatBot from './components/ChatBot'
 import CoursesPage from './pages/CoursesPage'
 import LoginPage from './pages/LoginPage'
 import DemoPage from './pages/DemoPage'
@@ -19,6 +20,7 @@ import EnrollPage from './pages/EnrollPage'
 import ContactPage from './pages/ContactPage'
 import AboutPage from './pages/AboutPage'
 import CourseDetailPage from './pages/CourseDetailPage'
+import BlogPage from './pages/BlogPage'
 
 function Home() {
   return (
@@ -50,9 +52,11 @@ function App() {
         <Route path="/enroll" element={<EnrollPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/about" element={<AboutPage />} />
+        <Route path="/blog" element={<BlogPage />} />
       </Routes>
       <Footer />
       <WhatsAppButton />
+      <ChatBot />
     </BrowserRouter>
   )
 }

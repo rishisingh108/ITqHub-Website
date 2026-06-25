@@ -14,7 +14,7 @@ export default function Hero() {
         {/* Left Content */}
         <div style={{ flex: 1, minWidth: '280px', maxWidth: '600px', zIndex: 2, position: 'relative' }}>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(255,255,255,.12)', border: '1px solid rgba(255,255,255,.2)', color: '#fff', padding: '8px 18px', borderRadius: '30px', fontSize: '13px', fontWeight: 500, marginBottom: '20px' }}>
-            🚀 #1 IT Training Institute in Hyderabad
+            🚀 #1 Leading EdTech Company in Hyderabad
           </div>
           <h1 style={{ fontSize: 'clamp(28px, 5vw, 52px)', fontWeight: 900, color: '#fff', lineHeight: 1.1, marginBottom: '16px' }}>
             Launch Your Tech<br />Career With<br />
@@ -24,7 +24,7 @@ export default function Hero() {
             Join 5000+ students who transformed their careers with hands-on training, real projects, and 100% placement support.
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '28px' }}>
-            {['✅ 100% Job Assistance', '🏆 Industry Certified', '🎥 Live + Recorded', '∞ Lifetime Access'].map(b => (
+            {['✅ 100% Job Assistance', '🏆 Industry Certified', '🎥 Live + Recorded', '📚 Mentor Support'].map(b => (
               <span key={b} style={{ background: 'rgba(255,255,255,.1)', border: '1px solid rgba(255,255,255,.2)', color: '#fff', padding: '6px 12px', borderRadius: '20px', fontSize: '12px' }}>{b}</span>
             ))}
           </div>

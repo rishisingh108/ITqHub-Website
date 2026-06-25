@@ -9,14 +9,14 @@ export default function Navbar() {
     <nav style={{
       position: 'sticky', top: 0, zIndex: 100,
       background: '#fff', borderBottom: '1px solid #e2e8f0',
-      padding: '0 24px', height: '64px',
+      padding: '0 24px', height: '70px',
       boxShadow: '0 2px 12px rgba(0,0,0,.07)'
     }}>
       <div style={{ maxWidth: '1200px', margin: '0 auto', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
 
         {/* Logo */}
-        <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none', flexShrink: 0 }}>
-          <svg width="36" height="36" viewBox="0 0 44 44" fill="none">
+        <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none', flexShrink: 0 }}>
+          <svg width="48" height="48" viewBox="0 0 44 44" fill="none">
             <polygon points="22,8 42,17 22,26 2,17" fill="#4f46e5"/>
             <path d="M10,20 L10,32 Q22,38 34,32 L34,20" fill="#4f46e5"/>
             <circle cx="22" cy="17" r="2.5" fill="white"/>
@@ -24,8 +24,8 @@ export default function Navbar() {
             <circle cx="42" cy="28" r="2" fill="#4f46e5"/>
           </svg>
           <div style={{ display: 'flex', alignItems: 'center' }}>
-            <span style={{ fontSize: '20px', fontWeight: 800, color: '#4f46e5' }}>ITq</span>
-            <span style={{ fontSize: '20px', fontWeight: 800, color: '#4f46e5' }}>Hub</span>
+            <span style={{ fontSize: '26px', fontWeight: 800, color: '#4f46e5' }}>ITq</span>
+            <span style={{ fontSize: '26px', fontWeight: 800, color: '#4f46e5' }}>Hub</span>
           </div>
         </Link>
 
@@ -63,7 +63,7 @@ export default function Navbar() {
       {/* Mobile Menu */}
       {menuOpen && (
         <div style={{
-          position: 'absolute', top: '64px', left: 0, right: 0,
+          position: 'absolute', top: '70px', left: 0, right: 0,
           background: '#fff', borderTop: '1px solid #e2e8f0',
           padding: '16px 24px', boxShadow: '0 8px 20px rgba(0,0,0,.1)',
           zIndex: 99

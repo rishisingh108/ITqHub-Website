@@ -1,17 +1,8 @@
 import { Link, useNavigate } from 'react-router-dom'
 import { useState } from 'react'
+import logo from '../assets/logo.png'
 
 const BLUE = '#4f46e5'
-
-const GradCapIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 90" width="42" height="42">
-    <polygon points="50,5 98,28 50,51 2,28" fill={BLUE}/>
-    <path d="M20,35 L20,58 Q20,72 50,72 Q80,72 80,58 L80,35 L50,51 Z" fill={BLUE}/>
-    <circle cx="50" cy="5" r="3.5" fill={BLUE}/>
-    <line x1="98" y1="28" x2="98" y2="55" stroke={BLUE} strokeWidth="3.5" strokeLinecap="round"/>
-    <circle cx="98" cy="59" r="5" fill={BLUE}/>
-  </svg>
-)
 
 export default function Navbar() {
   const navigate = useNavigate()
@@ -27,9 +18,8 @@ export default function Navbar() {
       <div style={{ maxWidth: '1200px', margin: '0 auto', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
 
         {/* Logo */}
-        <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none', flexShrink: 0 }}>
-          <GradCapIcon />
-          <span style={{ fontSize: '26px', fontWeight: 800, color: BLUE }}>ITqHub</span>
+        <Link to="/" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none', flexShrink: 0 }}>
+          <img src={logo} alt="ITqHub" style={{ height: '44px', objectFit: 'contain' }} />
         </Link>
 
         {/* Desktop Nav Links */}

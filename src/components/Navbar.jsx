@@ -1,6 +1,8 @@
 import { Link, useNavigate } from 'react-router-dom'
 import { useState } from 'react'
 
+const BLUE = '#4f46e5'
+
 export default function Navbar() {
   const navigate = useNavigate()
   const [menuOpen, setMenuOpen] = useState(false)
@@ -14,19 +16,19 @@ export default function Navbar() {
     }}>
       <div style={{ maxWidth: '1200px', margin: '0 auto', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
 
-        {/* Logo */}
-        <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none', flexShrink: 0 }}>
-          <svg width="48" height="48" viewBox="0 0 44 44" fill="none">
-            <polygon points="22,8 42,17 22,26 2,17" fill="#4f46e5"/>
-            <path d="M10,20 L10,32 Q22,38 34,32 L34,20" fill="#4f46e5"/>
-            <circle cx="22" cy="17" r="2.5" fill="white"/>
-            <line x1="42" y1="17" x2="42" y2="27" stroke="#4f46e5" strokeWidth="2.5" strokeLinecap="round"/>
-            <circle cx="42" cy="28" r="2" fill="#4f46e5"/>
+        {/* Logo - Graduation Cap + ITqHub */}
+        <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none', flexShrink: 0 }}>
+          <svg width="42" height="42" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            {/* Cap board */}
+            <polygon points="50,18 95,40 50,62 5,40" fill={BLUE}/>
+            {/* Cap body */}
+            <path d="M25,48 L25,70 Q50,84 75,70 L75,48 L50,62 Z" fill={BLUE}/>
+            {/* Tassel string */}
+            <line x1="95" y1="40" x2="95" y2="62" stroke={BLUE} strokeWidth="5" strokeLinecap="round"/>
+            {/* Tassel ball */}
+            <circle cx="95" cy="66" r="5" fill={BLUE}/>
           </svg>
-          <div style={{ display: 'flex', alignItems: 'center' }}>
-            <span style={{ fontSize: '26px', fontWeight: 800, color: '#4f46e5' }}>ITq</span>
-            <span style={{ fontSize: '26px', fontWeight: 800, color: '#4f46e5' }}>Hub</span>
-          </div>
+          <span style={{ fontSize: '26px', fontWeight: 800, color: BLUE }}>ITqHub</span>
         </Link>
 
         {/* Desktop Nav Links */}
@@ -43,7 +45,7 @@ export default function Navbar() {
           <button onClick={() => navigate('/login')} style={{ background: 'transparent', border: 'none', color: '#1e293b', fontWeight: 600, fontSize: '14px', cursor: 'pointer' }}>
             👤 Login
           </button>
-          <button onClick={() => navigate('/demo')} style={{ background: '#4f46e5', color: '#fff', border: 'none', padding: '9px 20px', borderRadius: '24px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
+          <button onClick={() => navigate('/demo')} style={{ background: BLUE, color: '#fff', border: 'none', padding: '9px 20px', borderRadius: '24px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
             Free Demo
           </button>
         </div>
@@ -77,14 +79,13 @@ export default function Navbar() {
             <button onClick={() => { navigate('/login'); setMenuOpen(false) }} style={{ flex: 1, background: '#f1f5f9', border: 'none', padding: '12px', borderRadius: '24px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
               👤 Login
             </button>
-            <button onClick={() => { navigate('/demo'); setMenuOpen(false) }} style={{ flex: 1, background: '#4f46e5', color: '#fff', border: 'none', padding: '12px', borderRadius: '24px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
+            <button onClick={() => { navigate('/demo'); setMenuOpen(false) }} style={{ flex: 1, background: BLUE, color: '#fff', border: 'none', padding: '12px', borderRadius: '24px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
               Free Demo
             </button>
           </div>
         </div>
       )}
 
-      {/* Mobile CSS */}
       <style>{`
         @media (max-width: 768px) {
           .hide-mobile { display: none !important; }

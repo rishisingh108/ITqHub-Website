@@ -1,10 +1,10 @@
 const features = [
-  { icon: '🏆', title: 'Industry Expert Trainers', desc: 'All our trainers are working professionals with 8+ years of real-world experience from top companies like TCS, Infosys, Google, Amazon.' },
+  { icon: '🏆', title: 'Industry Expert Trainers', desc: 'All our trainers are currently working professionals from top MNC companies with 8+ years of real-world experience from TCS, Infosys, Amazon, and more.' },
   { icon: '💼', title: '100% Job Assistance', desc: 'Dedicated placement team connects you with 200+ hiring partners. Resume building, mock interviews, and referrals included.' },
   { icon: '🔧', title: 'Project-Based Learning', desc: 'Every course includes 3-5 real-world projects. Build a portfolio that impresses employers from day one.' },
   { icon: '📅', title: 'Flexible Batch Timings', desc: 'Weekend, weekday, morning, and evening batches. Learn at your pace without disrupting your current schedule.' },
   { icon: '🎯', title: 'Certification Programs', desc: 'Get industry-recognized certifications that validate your skills and boost your profile in the job market.' },
-  { icon: '♾️', title: 'Lifetime Access', desc: 'Access to recorded sessions, course materials, and alumni network forever. Learning never stops at ITQHub.' },
+  { icon: '🤝', title: 'Dedicated Placement Support', desc: 'Our placement team works with 200+ hiring partners to connect 5000+ Working Professionals, Students, and Job Seekers with their dream jobs.' },
 ]
 
 export default function WhyUs() {
@@ -28,7 +28,7 @@ export default function WhyUs() {
 
         {/* Stats Banner */}
         <div style={{ background: '#1a3c6e', padding: '20px 24px', display: 'flex', justifyContent: 'center', gap: '24px', flexWrap: 'wrap', marginTop: '50px', borderRadius: '16px' }}>
-          {['🎓 5000+ Students Trained', '🤝 200+ Hiring Partners', '🏆 98% Placement Rate', '⭐ 4.8 / 5 Student Rating'].map(s => (
+          {['🎓 5000+ Working Professionals, Students & Job Seekers Trained', '🤝 200+ Hiring Partners', '🏆 98% Placement Rate', '⭐ 4.8 / 5 Student Rating'].map(s => (
             <div key={s} style={{ color: '#fff', fontSize: '14px', fontWeight: 600 }}>{s}</div>
           ))}
         </div>

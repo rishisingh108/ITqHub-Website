@@ -3,7 +3,7 @@ import { useState } from 'react'
 const faqs = [
   { q: 'Do I need prior experience to join?', a: 'No! Most of our courses start from basics. We have beginner-friendly tracks designed for freshers and career changers.' },
   { q: 'How is the placement support provided?', a: 'Our dedicated placement team provides resume building, mock interviews, LinkedIn profile optimization, and direct referrals to 200+ hiring partner companies.' },
-  { q: 'Are the sessions recorded?', a: 'Yes! All live sessions are recorded and available for lifetime access. You can revisit any class anytime through our student portal.' },
+  { q: 'Are the sessions recorded?', a: 'Yes! All live sessions are recorded and made available through our student portal. You can revisit any class anytime during your course duration.' },
   { q: 'What is the refund policy?', a: "We offer a 7-day money-back guarantee. If you're not satisfied after the first week of training, we'll process a full refund — no questions asked." },
   { q: 'Can I switch batches?', a: 'Yes! You can switch between morning, evening, weekend, or weekday batches based on your availability. Just inform us 48 hours in advance.' },
 ]
@@ -22,10 +22,10 @@ export default function FAQ() {
         </div>
         <div>
           {faqs.map((f, i) => (
-            <div key={i} onClick={() => setOpen(open === i ? -1 : i)} style={{ border: `1.5px solid ${open === i ? '#1a3c6e' : '#e2e8f0'}`, borderRadius: '12px', marginBottom: '10px', overflow: 'hidden', cursor: 'pointer' }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '16px 18px', fontWeight: 600, fontSize: '14px', color: open === i ? '#1a3c6e' : '#1e293b' }}>
+            <div key={i} onClick={() => setOpen(open === i ? -1 : i)} style={{ border: `1.5px solid ${open === i ? '#4f46e5' : '#e2e8f0'}`, borderRadius: '12px', marginBottom: '10px', overflow: 'hidden', cursor: 'pointer' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '16px 18px', fontWeight: 600, fontSize: '14px', color: open === i ? '#4f46e5' : '#1e293b' }}>
                 {f.q}
-                <span style={{ color: '#1a3c6e', fontSize: '20px', transform: open === i ? 'rotate(45deg)' : 'none', transition: '.3s', display: 'inline-block', flexShrink: 0, marginLeft: '8px' }}>+</span>
+                <span style={{ color: '#4f46e5', fontSize: '20px', transform: open === i ? 'rotate(45deg)' : 'none', transition: '.3s', display: 'inline-block', flexShrink: 0, marginLeft: '8px' }}>+</span>
               </div>
               {open === i && <div style={{ padding: '0 18px 16px', fontSize: '14px', color: '#64748b', lineHeight: 1.7 }}>{f.a}</div>}
             </div>

@@ -1,3 +1,5 @@
+import logo from '../assets/logo.png'
+
 export default function Footer() {
   return (
     <footer style={{ background: '#0a1628', padding: '50px 24px 24px' }}>
@@ -6,9 +8,8 @@ export default function Footer() {
 
           {/* Brand */}
           <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px' }}>
-              <div style={{ background: '#1a3c6e', color: '#fff', fontWeight: 900, fontSize: '16px', padding: '5px 9px', borderRadius: '8px' }}>IQ</div>
-              <div style={{ fontSize: '20px', fontWeight: 700, color: '#fff' }}>ITQ<span style={{ color: '#4f46e5' }}>Hub</span></div>
+            <div style={{ marginBottom: '14px' }}>
+              <img src={logo} alt="ITqHub" style={{ height: '40px', objectFit: 'contain', filter: 'brightness(0) invert(1)' }} />
             </div>
             <p style={{ color: 'rgba(255,255,255,.6)', fontSize: '13px', lineHeight: 1.7, marginBottom: '18px' }}>
               Empowering careers through industry-relevant IT training. Join 5000+ Working Professionals, Students, and Job Seekers who transformed their careers with ITQHub.
@@ -26,7 +27,7 @@ export default function Footer() {
             { title: 'Popular Courses', items: ['Data Science & ML', 'AWS Cloud', 'Full Stack MERN', 'DevOps & Kubernetes', 'Java Full Stack', 'Digital Marketing'] },
           ].map(col => (
             <div key={col.title}>
-              <h4 style={{ color: '#fff', fontSize: '14px', fontWeight: 700, marginBottom: '6px', paddingBottom: '8px', borderBottom: '2px solid #1a3c6e', display: 'inline-block' }}>{col.title}</h4>
+              <h4 style={{ color: '#fff', fontSize: '14px', fontWeight: 700, marginBottom: '6px', paddingBottom: '8px', borderBottom: '2px solid #4f46e5', display: 'inline-block' }}>{col.title}</h4>
               <ul style={{ listStyle: 'none', marginTop: '12px' }}>
                 {col.items.map(i => (
                   <li key={i} style={{ marginBottom: '8px' }}>
@@ -39,7 +40,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 style={{ color: '#fff', fontSize: '14px', fontWeight: 700, marginBottom: '6px', paddingBottom: '8px', borderBottom: '2px solid #1a3c6e', display: 'inline-block' }}>Get In Touch</h4>
+            <h4 style={{ color: '#fff', fontSize: '14px', fontWeight: 700, marginBottom: '6px', paddingBottom: '8px', borderBottom: '2px solid #4f46e5', display: 'inline-block' }}>Get In Touch</h4>
             <div style={{ marginTop: '12px' }}>
               {[
                 ['📍', '3rd Floor, Manjeera Trinity Corporate, JNTU-Hitech City Road, Kukatpally, Hyderabad – 500 072, Telangana'],

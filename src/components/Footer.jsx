@@ -1,4 +1,5 @@
 import logo from '../assets/logo.png'
+import { Facebook, Linkedin, Instagram, Youtube, MapPin, Phone, Mail } from 'lucide-react'
 
 export default function Footer() {
   return (
@@ -9,14 +10,22 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div style={{ marginBottom: '14px' }}>
-              <img src={logo} alt="ITqHub" style={{ height: '40px', objectFit: 'contain', filter: 'brightness(0) invert(1)' }} />
+              <img src={logo} alt="ITqHub" style={{ height: '44px', objectFit: 'contain' }} />
             </div>
             <p style={{ color: 'rgba(255,255,255,.6)', fontSize: '13px', lineHeight: 1.7, marginBottom: '18px' }}>
               Empowering careers through industry-relevant IT training. Join 5000+ Working Professionals, Students, and Job Seekers who transformed their careers with ITQHub.
             </p>
             <div style={{ display: 'flex', gap: '10px' }}>
-              {['f', 'in', '📷', '▶'].map(s => (
-                <div key={s} style={{ width: '36px', height: '36px', borderRadius: '8px', background: 'rgba(255,255,255,.1)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', fontSize: '13px' }}>{s}</div>
+              {[
+                { icon: <Facebook size={16} />, href: '#' },
+                { icon: <Linkedin size={16} />, href: '#' },
+                { icon: <Instagram size={16} />, href: '#' },
+                { icon: <Youtube size={16} />, href: '#' },
+              ].map((s, i) => (
+                <a key={i} href={s.href} target="_blank" rel="noopener noreferrer"
+                  style={{ width: '36px', height: '36px', borderRadius: '8px', background: 'rgba(255,255,255,.1)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', textDecoration: 'none' }}>
+                  {s.icon}
+                </a>
               ))}
             </div>
           </div>
@@ -43,12 +52,12 @@ export default function Footer() {
             <h4 style={{ color: '#fff', fontSize: '14px', fontWeight: 700, marginBottom: '6px', paddingBottom: '8px', borderBottom: '2px solid #4f46e5', display: 'inline-block' }}>Get In Touch</h4>
             <div style={{ marginTop: '12px' }}>
               {[
-                ['📍', '3rd Floor, Manjeera Trinity Corporate, JNTU-Hitech City Road, Kukatpally, Hyderabad – 500 072, Telangana'],
-                ['📞', '+91 92814 33642'],
-                ['✉️', 'info@itqhub.com'],
-              ].map(([icon, text]) => (
+                { icon: <MapPin size={14} />, text: '3rd Floor, Manjeera Trinity Corporate, JNTU-Hitech City Road, Kukatpally, Hyderabad – 500 072, Telangana' },
+                { icon: <Phone size={14} />, text: '+91 92814 33642' },
+                { icon: <Mail size={14} />, text: 'info@itqhub.com' },
+              ].map(({ icon, text }) => (
                 <div key={text} style={{ display: 'flex', gap: '10px', marginBottom: '12px', color: 'rgba(255,255,255,.7)', fontSize: '13px', alignItems: 'flex-start' }}>
-                  <span style={{ color: '#4f46e5', flexShrink: 0 }}>{icon}</span>
+                  <span style={{ color: '#4f46e5', flexShrink: 0, marginTop: '2px' }}>{icon}</span>
                   <span style={{ lineHeight: 1.6 }}>{text}</span>
                 </div>
               ))}

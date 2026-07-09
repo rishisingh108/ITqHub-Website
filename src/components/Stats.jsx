@@ -4,6 +4,7 @@ import techMahindraLogo from '../assets/logos/techmahindra.png'
 import hclLogo from '../assets/logos/hcl.png'
 import cognizantLogo from '../assets/logos/cognizant.png'
 import { GraduationCap, Rocket, Users, BookOpen, Trophy, Monitor } from 'lucide-react'
+import CountUp from './CountUp'
 
 const stats = [
   { icon: <GraduationCap size={24} />, num: '5,000+', label: 'Students Placed', color: '#3b82f6', bg: '#eff6ff' },
@@ -37,7 +38,7 @@ export default function Stats() {
               <div className="icon-pop" style={{ width: '48px', height: '48px', borderRadius: '12px', background: s.bg, display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 12px', color: s.color }}>
                 {s.icon}
               </div>
-              <div style={{ fontSize: '28px', fontWeight: 800, color: s.color, marginBottom: '4px' }}>{s.num}</div>
+              <div style={{ fontSize: '28px', fontWeight: 800, color: s.color, marginBottom: '4px' }}><CountUp value={s.num} /></div>
               <div style={{ fontSize: '12px', color: '#64748b' }}>{s.label}</div>
             </div>
           ))}

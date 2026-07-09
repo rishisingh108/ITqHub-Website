@@ -1,5 +1,6 @@
 import { useNavigate } from 'react-router-dom'
 import { Rocket, CheckCircle, Award, Video, BookOpen, ArrowRight, Play, TrendingUp } from 'lucide-react'
+import CountUp from './CountUp'
 
 const courses = ['Data Science & ML', 'AWS Cloud', 'Full Stack MERN', 'DevOps & Docker']
 
@@ -59,7 +60,7 @@ export default function Hero() {
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1px', background: '#e2e8f0', borderRadius: '8px', overflow: 'hidden', marginBottom: '16px' }}>
             {[['5000+', 'Students Placed'], ['98%', 'Placement Rate'], ['200+', 'Hiring Partners'], ['50+', 'Expert Trainers']].map(([n, l]) => (
               <div key={l} style={{ background: '#fff', padding: '14px', textAlign: 'center' }}>
-                <div style={{ fontSize: '24px', fontWeight: 800, color: '#1a3c6e' }}>{n}</div>
+                <div style={{ fontSize: '24px', fontWeight: 800, color: '#1a3c6e' }}><CountUp value={n} /></div>
                 <div style={{ fontSize: '11px', color: '#64748b', marginTop: '4px' }}>{l}</div>
               </div>
             ))}

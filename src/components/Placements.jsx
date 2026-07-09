@@ -1,4 +1,5 @@
 import { BookOpen, ArrowRight, Building2, TrendingUp } from 'lucide-react'
+import CountUp from './CountUp'
 
 const placements = [
   { name: 'Rahul Verma', before: 'BPO Executive', after: 'Software Developer', company: 'TCS', salary: '6.5 LPA', course: 'Java Full Stack', avatar: '👨', hike: '120%' },
@@ -61,7 +62,7 @@ export default function Placements() {
         <div style={{ marginTop: '40px', background: '#1a3c6e', borderRadius: '16px', padding: '24px', display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '32px' }}>
           {[['5000+', 'Students Placed'], ['98%', 'Placement Rate'], ['200+', 'Hiring Partners'], ['₹12 LPA', 'Highest Package']].map(([num, label]) => (
             <div key={label} style={{ textAlign: 'center' }}>
-              <div style={{ fontSize: '28px', fontWeight: 900, color: '#fff' }}>{num}</div>
+              <div style={{ fontSize: '28px', fontWeight: 900, color: '#fff' }}><CountUp value={num} /></div>
               <div style={{ fontSize: '13px', color: 'rgba(255,255,255,.7)', marginTop: '4px' }}>{label}</div>
             </div>
           ))}

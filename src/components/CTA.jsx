@@ -1,4 +1,5 @@
 import { useNavigate } from 'react-router-dom'
+import { BookOpen, CalendarCheck } from 'lucide-react'
 
 export default function CTA() {
   const navigate = useNavigate()
@@ -10,8 +11,12 @@ export default function CTA() {
           <p style={{ color: 'rgba(255,255,255,.8)', fontSize: '15px' }}>Join 5000+ students who chose ITQHub. Book a FREE demo class today.</p>
         </div>
         <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-          <button onClick={() => navigate('/courses')} style={{ background: '#1a3c6e', color: '#fff', border: '2px solid #fff', padding: '12px 24px', borderRadius: '30px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>Browse Courses</button>
-          <button onClick={() => navigate('/demo')} style={{ background: 'transparent', color: '#fff', border: '2px solid rgba(255,255,255,.6)', padding: '12px 24px', borderRadius: '30px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>Book Free Demo</button>
+          <button onClick={() => navigate('/courses')} style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: '#1a3c6e', color: '#fff', border: '2px solid #fff', padding: '12px 24px', borderRadius: '30px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
+            <BookOpen size={16} /> Browse Courses
+          </button>
+          <button onClick={() => navigate('/demo')} style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'transparent', color: '#fff', border: '2px solid rgba(255,255,255,.6)', padding: '12px 24px', borderRadius: '30px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
+            <CalendarCheck size={16} /> Book Free Demo
+          </button>
         </div>
       </div>
     </div>

@@ -1,8 +1,10 @@
+import { BookOpen, CalendarCheck, Code2, BriefcaseBusiness } from 'lucide-react'
+
 const steps = [
-  { num: '01', title: 'Choose a Course', desc: 'Browse 8+ industry-relevant programs and pick the one aligned with your career goals.' },
-  { num: '02', title: 'Book a Free Demo', desc: 'Attend a free demo session with our expert trainers before making any commitment.' },
-  { num: '03', title: 'Learn & Build', desc: 'Attend live classes, work on real projects, and build a portfolio that stands out.' },
-  { num: '04', title: 'Get Placed', desc: 'Our placement team connects you with 200+ hiring partners for interviews and job offers.' },
+  { num: '01', icon: <BookOpen size={24} />, title: 'Choose a Course', desc: 'Browse 8+ industry-relevant programs and pick the one aligned with your career goals.' },
+  { num: '02', icon: <CalendarCheck size={24} />, title: 'Book a Free Demo', desc: 'Attend a free demo session with our expert trainers before making any commitment.' },
+  { num: '03', icon: <Code2 size={24} />, title: 'Learn & Build', desc: 'Attend live classes, work on real projects, and build a portfolio that stands out.' },
+  { num: '04', icon: <BriefcaseBusiness size={24} />, title: 'Get Placed', desc: 'Our placement team connects you with 200+ hiring partners for interviews and job offers.' },
 ]
 
 export default function HowItWorks() {
@@ -14,9 +16,12 @@ export default function HowItWorks() {
           <h2 style={{ fontSize: 'clamp(28px, 5vw, 42px)', fontWeight: 800, color: '#0f2044', marginBottom: '40px' }}>Your Journey to a New Career</h2>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '24px' }}>
-          {steps.map((s, i) => (
+          {steps.map(s => (
             <div key={s.num} style={{ textAlign: 'center', padding: '20px' }}>
-              <div style={{ width: '56px', height: '56px', borderRadius: '50%', background: '#1a3c6e', color: '#fff', fontSize: '18px', fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 16px' }}>{s.num}</div>
+              <div style={{ width: '64px', height: '64px', borderRadius: '50%', background: '#1a3c6e', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 16px', flexDirection: 'column', gap: '2px' }}>
+                {s.icon}
+              </div>
+              <div style={{ fontSize: '12px', fontWeight: 700, color: '#4f46e5', marginBottom: '6px', letterSpacing: '1px' }}>STEP {s.num}</div>
               <div style={{ fontSize: '16px', fontWeight: 700, color: '#0f2044', marginBottom: '8px' }}>{s.title}</div>
               <div style={{ fontSize: '13px', color: '#64748b', lineHeight: 1.6 }}>{s.desc}</div>
             </div>

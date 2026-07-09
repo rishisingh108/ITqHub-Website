@@ -1,9 +1,17 @@
 import { useNavigate } from 'react-router-dom'
+import { Rocket, CheckCircle, Award, Video, BookOpen, ArrowRight, Play, TrendingUp } from 'lucide-react'
 
 const courses = ['Data Science & ML', 'AWS Cloud', 'Full Stack MERN', 'DevOps & Docker']
 
 export default function Hero() {
   const navigate = useNavigate()
+
+  const badges = [
+    { icon: <CheckCircle size={13} />, text: '100% Job Assistance' },
+    { icon: <Award size={13} />, text: 'Industry Certified' },
+    { icon: <Video size={13} />, text: 'Live + Recorded' },
+    { icon: <BookOpen size={13} />, text: 'Mentor Support' },
+  ]
 
   return (
     <>
@@ -14,7 +22,7 @@ export default function Hero() {
         {/* Left Content */}
         <div style={{ flex: 1, minWidth: '280px', maxWidth: '600px', zIndex: 2, position: 'relative' }}>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(255,255,255,.12)', border: '1px solid rgba(255,255,255,.2)', color: '#fff', padding: '8px 18px', borderRadius: '30px', fontSize: '13px', fontWeight: 500, marginBottom: '20px' }}>
-            🚀 #1 Leading EdTech Company in Hyderabad
+            <Rocket size={14} /> #1 Leading EdTech Company in Hyderabad
           </div>
           <h1 style={{ fontSize: 'clamp(28px, 5vw, 52px)', fontWeight: 900, color: '#fff', lineHeight: 1.1, marginBottom: '16px' }}>
             Launch Your Tech<br />Career With<br />
@@ -24,16 +32,18 @@ export default function Hero() {
             Join 5000+ students who transformed their careers with hands-on training, real projects, and 100% placement support.
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '28px' }}>
-            {['✅ 100% Job Assistance', '🏆 Industry Certified', '🎥 Live + Recorded', '📚 Mentor Support'].map(b => (
-              <span key={b} style={{ background: 'rgba(255,255,255,.1)', border: '1px solid rgba(255,255,255,.2)', color: '#fff', padding: '6px 12px', borderRadius: '20px', fontSize: '12px' }}>{b}</span>
+            {badges.map(b => (
+              <span key={b.text} style={{ display: 'inline-flex', alignItems: 'center', gap: '5px', background: 'rgba(255,255,255,.1)', border: '1px solid rgba(255,255,255,.2)', color: '#fff', padding: '6px 12px', borderRadius: '20px', fontSize: '12px' }}>
+                {b.icon} {b.text}
+              </span>
             ))}
           </div>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-            <button onClick={() => navigate('/courses')} style={{ background: '#1a3c6e', color: '#fff', padding: '12px 24px', borderRadius: '30px', fontWeight: 700, fontSize: '14px', border: 'none', cursor: 'pointer' }}>
-              Explore Courses →
+            <button onClick={() => navigate('/courses')} style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: '#1a3c6e', color: '#fff', padding: '12px 24px', borderRadius: '30px', fontWeight: 700, fontSize: '14px', border: 'none', cursor: 'pointer' }}>
+              Explore Courses <ArrowRight size={16} />
             </button>
-            <button onClick={() => navigate('/demo')} style={{ background: 'transparent', color: '#fff', border: '2px solid rgba(255,255,255,.6)', padding: '12px 24px', borderRadius: '30px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
-              ▶ Book Free Demo
+            <button onClick={() => navigate('/demo')} style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: 'transparent', color: '#fff', border: '2px solid rgba(255,255,255,.6)', padding: '12px 24px', borderRadius: '30px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
+              <Play size={14} /> Book Free Demo
             </button>
           </div>
         </div>
@@ -54,10 +64,12 @@ export default function Hero() {
               </div>
             ))}
           </div>
-          <div style={{ fontWeight: 600, fontSize: '13px', marginBottom: '10px' }}>🔥 Top Trending Courses</div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontWeight: 600, fontSize: '13px', marginBottom: '10px' }}>
+            <TrendingUp size={14} color="#ef4444" /> Top Trending Courses
+          </div>
           {courses.map(c => (
             <div key={c} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '8px 0', borderBottom: '1px solid #f1f5f9', fontSize: '13px' }}>
-              <span>✅ {c}</span>
+              <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}><CheckCircle size={13} color="#4f46e5" /> {c}</span>
               <span onClick={() => navigate('/courses')} style={{ color: '#1a3c6e', fontWeight: 600, fontSize: '12px', cursor: 'pointer' }}>Enroll →</span>
             </div>
           ))}

@@ -18,13 +18,13 @@ export default function FAQ() {
           <div style={{ display: 'inline-block', background: '#e8f0fe', color: '#1a3c6e', fontSize: '12px', fontWeight: 700, padding: '6px 16px', borderRadius: '20px', marginBottom: '16px' }}>FAQ</div>
           <h2 style={{ fontSize: 'clamp(24px, 4vw, 36px)', fontWeight: 800, color: '#0f2044', lineHeight: 1.2, marginBottom: '16px' }}>Frequently Asked Questions</h2>
           <p style={{ color: '#64748b', fontSize: '15px', marginBottom: '24px' }}>Can't find what you're looking for? Our team is happy to help.</p>
-          <button style={{ background: '#1a3c6e', color: '#fff', border: 'none', padding: '14px 28px', borderRadius: '30px', fontWeight: 700, fontSize: '15px', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <button className="btn-anim" style={{ background: '#1a3c6e', color: '#fff', border: 'none', padding: '14px 28px', borderRadius: '30px', fontWeight: 700, fontSize: '15px', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px' }}>
             <Phone size={16} /> Call Us Now
           </button>
         </div>
         <div>
           {faqs.map((f, i) => (
-            <div key={i} onClick={() => setOpen(open === i ? -1 : i)} style={{ border: `1.5px solid ${open === i ? '#4f46e5' : '#e2e8f0'}`, borderRadius: '12px', marginBottom: '10px', overflow: 'hidden', cursor: 'pointer' }}>
+            <div key={i} onClick={() => setOpen(open === i ? -1 : i)} style={{ border: `1.5px solid ${open === i ? '#4f46e5' : '#e2e8f0'}`, borderRadius: '12px', marginBottom: '10px', overflow: 'hidden', cursor: 'pointer', transition: 'border-color .25s ease, transform .2s ease' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '16px 18px', fontWeight: 600, fontSize: '14px', color: open === i ? '#4f46e5' : '#1e293b' }}>
                 {f.q}
                 <span style={{ color: '#4f46e5', flexShrink: 0, marginLeft: '8px' }}>

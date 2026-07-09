@@ -13,6 +13,7 @@ import CTA from './components/CTA'
 import Footer from './components/Footer'
 import WhatsAppButton from './components/WhatsAppButton'
 import ChatBot from './components/ChatBot'
+import Reveal from './components/Reveal'
 import CoursesPage from './pages/CoursesPage'
 import LoginPage from './pages/LoginPage'
 import DemoPage from './pages/DemoPage'
@@ -26,15 +27,15 @@ function Home() {
   return (
     <>
       <Hero />
-      <Stats />
-      <Courses />
-      <Mentors />
-      <WhyUs />
-      <HowItWorks />
-      <Placements />
-      <Testimonials />
-      <FAQ />
-      <CTA />
+      <Reveal><Stats /></Reveal>
+      <Reveal><Courses /></Reveal>
+      <Reveal><Mentors /></Reveal>
+      <Reveal><WhyUs /></Reveal>
+      <Reveal><HowItWorks /></Reveal>
+      <Reveal><Placements /></Reveal>
+      <Reveal><Testimonials /></Reveal>
+      <Reveal><FAQ /></Reveal>
+      <Reveal><CTA /></Reveal>
     </>
   )
 }

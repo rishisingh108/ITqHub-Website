@@ -17,8 +17,8 @@ export default function HowItWorks() {
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '24px' }}>
           {steps.map(s => (
-            <div key={s.num} style={{ textAlign: 'center', padding: '20px' }}>
-              <div style={{ width: '64px', height: '64px', borderRadius: '50%', background: '#1a3c6e', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 16px', flexDirection: 'column', gap: '2px' }}>
+            <div key={s.num} className="card-lift" style={{ textAlign: 'center', padding: '20px', borderRadius: '16px' }}>
+              <div className="icon-pop" style={{ width: '64px', height: '64px', borderRadius: '50%', background: '#1a3c6e', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 16px', flexDirection: 'column', gap: '2px' }}>
                 {s.icon}
               </div>
               <div style={{ fontSize: '12px', fontWeight: 700, color: '#4f46e5', marginBottom: '6px', letterSpacing: '1px' }}>STEP {s.num}</div>

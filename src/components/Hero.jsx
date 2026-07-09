@@ -20,8 +20,8 @@ export default function Hero() {
         <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(135deg,rgba(10,22,40,0.92) 0%,rgba(15,32,68,0.88) 50%,rgba(26,60,110,0.82) 100%)', zIndex: 1 }} />
 
         {/* Left Content */}
-        <div style={{ flex: 1, minWidth: '280px', maxWidth: '600px', zIndex: 2, position: 'relative' }}>
-          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(255,255,255,.12)', border: '1px solid rgba(255,255,255,.2)', color: '#fff', padding: '8px 18px', borderRadius: '30px', fontSize: '13px', fontWeight: 500, marginBottom: '20px' }}>
+        <div className="fade-in-up" style={{ flex: 1, minWidth: '280px', maxWidth: '600px', zIndex: 2, position: 'relative' }}>
+          <div className="float-anim" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(255,255,255,.12)', border: '1px solid rgba(255,255,255,.2)', color: '#fff', padding: '8px 18px', borderRadius: '30px', fontSize: '13px', fontWeight: 500, marginBottom: '20px' }}>
             <Rocket size={14} /> #1 Leading EdTech Company in Hyderabad
           </div>
           <h1 style={{ fontSize: 'clamp(28px, 5vw, 52px)', fontWeight: 900, color: '#fff', lineHeight: 1.1, marginBottom: '16px' }}>
@@ -33,23 +33,23 @@ export default function Hero() {
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginBottom: '28px' }}>
             {badges.map(b => (
-              <span key={b.text} style={{ display: 'inline-flex', alignItems: 'center', gap: '5px', background: 'rgba(255,255,255,.1)', border: '1px solid rgba(255,255,255,.2)', color: '#fff', padding: '6px 12px', borderRadius: '20px', fontSize: '12px' }}>
+              <span key={b.text} className="icon-pop" style={{ display: 'inline-flex', alignItems: 'center', gap: '5px', background: 'rgba(255,255,255,.1)', border: '1px solid rgba(255,255,255,.2)', color: '#fff', padding: '6px 12px', borderRadius: '20px', fontSize: '12px' }}>
                 {b.icon} {b.text}
               </span>
             ))}
           </div>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-            <button onClick={() => navigate('/courses')} style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: '#1a3c6e', color: '#fff', padding: '12px 24px', borderRadius: '30px', fontWeight: 700, fontSize: '14px', border: 'none', cursor: 'pointer' }}>
+            <button onClick={() => navigate('/courses')} className="btn-anim" style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: '#1a3c6e', color: '#fff', padding: '12px 24px', borderRadius: '30px', fontWeight: 700, fontSize: '14px', border: 'none', cursor: 'pointer' }}>
               Explore Courses <ArrowRight size={16} />
             </button>
-            <button onClick={() => navigate('/demo')} style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: 'transparent', color: '#fff', border: '2px solid rgba(255,255,255,.6)', padding: '12px 24px', borderRadius: '30px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
+            <button onClick={() => navigate('/demo')} className="btn-anim" style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: 'transparent', color: '#fff', border: '2px solid rgba(255,255,255,.6)', padding: '12px 24px', borderRadius: '30px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
               <Play size={14} /> Book Free Demo
             </button>
           </div>
         </div>
 
         {/* Right Card */}
-        <div style={{ background: '#fff', borderRadius: '16px', padding: '24px', width: '100%', maxWidth: '440px', boxShadow: '0 20px 60px rgba(0,0,0,.3)', zIndex: 2, position: 'relative' }}>
+        <div className="fade-in-up delay-2 card-lift" style={{ background: '#fff', borderRadius: '16px', padding: '24px', width: '100%', maxWidth: '440px', boxShadow: '0 20px 60px rgba(0,0,0,.3)', zIndex: 2, position: 'relative' }}>
           <div style={{ fontSize: '12px', color: '#64748b', marginBottom: '14px', display: 'flex', alignItems: 'center', gap: '6px' }}>
             <span style={{ color: '#22c55e' }}>●</span>
             <span style={{ color: '#eab308' }}>●</span>
@@ -70,10 +70,10 @@ export default function Hero() {
           {courses.map(c => (
             <div key={c} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '8px 0', borderBottom: '1px solid #f1f5f9', fontSize: '13px' }}>
               <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}><CheckCircle size={13} color="#4f46e5" /> {c}</span>
-              <span onClick={() => navigate('/courses')} style={{ color: '#1a3c6e', fontWeight: 600, fontSize: '12px', cursor: 'pointer' }}>Enroll →</span>
+              <span onClick={() => navigate('/courses')} className="link-anim" style={{ color: '#1a3c6e', fontWeight: 600, fontSize: '12px', cursor: 'pointer' }}>Enroll →</span>
             </div>
           ))}
-          <button onClick={() => navigate('/courses')} style={{ width: '100%', background: '#1a3c6e', color: '#fff', border: 'none', padding: '12px', borderRadius: '10px', fontWeight: 700, fontSize: '14px', cursor: 'pointer', marginTop: '12px' }}>
+          <button onClick={() => navigate('/courses')} className="btn-anim" style={{ width: '100%', background: '#1a3c6e', color: '#fff', border: 'none', padding: '12px', borderRadius: '10px', fontWeight: 700, fontSize: '14px', cursor: 'pointer', marginTop: '12px' }}>
             View All Courses
           </button>
         </div>

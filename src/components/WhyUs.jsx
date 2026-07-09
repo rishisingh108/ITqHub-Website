@@ -27,8 +27,8 @@ export default function WhyUs() {
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
           {features.map(f => (
-            <div key={f.title} style={{ background: '#fff', border: '1px solid #e2e8f0', borderRadius: '16px', padding: '24px' }}>
-              <div style={{ width: '52px', height: '52px', borderRadius: '14px', background: '#e8f0fe', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#1a3c6e', marginBottom: '16px' }}>{f.icon}</div>
+            <div key={f.title} className="card-lift" style={{ background: '#fff', border: '1px solid #e2e8f0', borderRadius: '16px', padding: '24px' }}>
+              <div className="icon-pop" style={{ width: '52px', height: '52px', borderRadius: '14px', background: '#e8f0fe', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#1a3c6e', marginBottom: '16px' }}>{f.icon}</div>
               <div style={{ fontSize: '16px', fontWeight: 700, color: '#0f2044', marginBottom: '8px' }}>{f.title}</div>
               <div style={{ fontSize: '14px', color: '#64748b', lineHeight: 1.7 }}>{f.desc}</div>
             </div>

@@ -4,6 +4,7 @@ export default function WhatsAppButton() {
       href="https://wa.me/919281433642?text=Hi%20ITQHub!%20I%20want%20to%20know%20more%20about%20your%20courses."
       target="_blank"
       rel="noopener noreferrer"
+      className="pulse-glow"
       style={{
         position: 'fixed',
         bottom: '24px',

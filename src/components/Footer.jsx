@@ -23,7 +23,7 @@ export default function Footer() {
                 { label: 'Instagram', href: '#', svg: <svg width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg> },
                 { label: 'YouTube', href: '#', svg: <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58a2.78 2.78 0 001.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg> },
               ].map((s) => (
-                <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer"
+                <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" className="btn-anim"
                   style={{ width: '36px', height: '36px', borderRadius: '8px', background: 'rgba(255,255,255,.1)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', textDecoration: 'none' }}>
                   {s.svg}
                 </a>
@@ -41,7 +41,7 @@ export default function Footer() {
               <ul style={{ listStyle: 'none', marginTop: '12px' }}>
                 {col.items.map(i => (
                   <li key={i} style={{ marginBottom: '8px' }}>
-                    <a href="#" style={{ color: 'rgba(255,255,255,.65)', fontSize: '13px', textDecoration: 'none' }}>→ {i}</a>
+                    <a href="#" className="link-anim" style={{ color: 'rgba(255,255,255,.65)', fontSize: '13px', textDecoration: 'none' }}>→ {i}</a>
                   </li>
                 ))}
               </ul>
@@ -77,7 +77,7 @@ export default function Footer() {
           </p>
           <div style={{ display: 'flex', gap: '16px' }}>
             {['Privacy Policy', 'Terms of Service', 'Sitemap'].map(l => (
-              <a key={l} href="#" style={{ color: 'rgba(255,255,255,.5)', fontSize: '12px', textDecoration: 'none' }}>{l}</a>
+              <a key={l} href="#" className="link-anim" style={{ color: 'rgba(255,255,255,.5)', fontSize: '12px', textDecoration: 'none' }}>{l}</a>
             ))}
           </div>
         </div>

@@ -18,7 +18,7 @@ export default function Navbar() {
       <div style={{ maxWidth: '1200px', margin: '0 auto', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
 
         {/* Logo */}
-        <Link to="/" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none', flexShrink: 0 }}>
+        <Link to="/" className="icon-pop" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none', flexShrink: 0 }}>
           <img src={logo} alt="ITqHub" style={{ height: '44px', objectFit: 'contain' }} />
         </Link>
 
@@ -26,17 +26,17 @@ export default function Navbar() {
         <ul style={{ listStyle: 'none', display: 'flex', gap: '28px', margin: 0 }} className="hide-mobile">
           {[['Home', '/'], ['Courses', '/courses'], ['About', '/about'], ['Blog', '/blog'], ['Contact', '/contact']].map(([name, path]) => (
             <li key={name}>
-              <Link to={path} style={{ fontWeight: 500, fontSize: '15px', color: '#1e293b', textDecoration: 'none' }}>{name}</Link>
+              <Link to={path} className="link-anim" style={{ fontWeight: 500, fontSize: '15px', color: '#1e293b', textDecoration: 'none' }}>{name}</Link>
             </li>
           ))}
         </ul>
 
         {/* Desktop Buttons */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }} className="hide-mobile">
-          <button onClick={() => navigate('/login')} style={{ background: 'transparent', border: 'none', color: '#1e293b', fontWeight: 600, fontSize: '14px', cursor: 'pointer' }}>
+          <button onClick={() => navigate('/login')} className="btn-anim" style={{ background: 'transparent', border: 'none', color: '#1e293b', fontWeight: 600, fontSize: '14px', cursor: 'pointer' }}>
             👤 Login
           </button>
-          <button onClick={() => navigate('/demo')} style={{ background: BLUE, color: '#fff', border: 'none', padding: '9px 20px', borderRadius: '24px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
+          <button onClick={() => navigate('/demo')} className="btn-anim" style={{ background: BLUE, color: '#fff', border: 'none', padding: '9px 20px', borderRadius: '24px', fontWeight: 700, fontSize: '14px', cursor: 'pointer' }}>
             Free Demo
           </button>
         </div>

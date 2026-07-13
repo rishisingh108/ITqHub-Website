@@ -25,7 +25,7 @@ export default function WhyUs() {
           <h2 style={{ fontSize: 'clamp(28px, 5vw, 42px)', fontWeight: 800, color: '#0f2044', marginBottom: '14px' }}>What Makes ITQHub Different?</h2>
           <p style={{ fontSize: '16px', color: '#64748b', maxWidth: '600px', margin: '0 auto 40px', lineHeight: 1.7 }}>We don't just teach — we transform careers with real-world skills, expert mentorship, and guaranteed placement support.</p>
         </div>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '20px' }} className="whyus-grid">
           {features.map(f => (
             <div key={f.title} className="card-lift" style={{ background: '#fff', border: '1px solid #e2e8f0', borderRadius: '16px', padding: '24px' }}>
               <div className="icon-pop" style={{ width: '52px', height: '52px', borderRadius: '14px', background: '#e8f0fe', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#1a3c6e', marginBottom: '16px' }}>{f.icon}</div>
@@ -34,6 +34,14 @@ export default function WhyUs() {
             </div>
           ))}
         </div>
+        <style>{`
+          @media (max-width: 900px) {
+            .whyus-grid { grid-template-columns: repeat(2, 1fr) !important; }
+          }
+          @media (max-width: 560px) {
+            .whyus-grid { grid-template-columns: 1fr !important; }
+          }
+        `}</style>
         <div style={{ background: '#1a3c6e', padding: '20px 24px', display: 'flex', justifyContent: 'center', gap: '24px', flexWrap: 'wrap', marginTop: '50px', borderRadius: '16px' }}>
           {bannerStats.map(s => (
             <div key={s.text} style={{ color: '#fff', fontSize: '14px', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '6px' }}>

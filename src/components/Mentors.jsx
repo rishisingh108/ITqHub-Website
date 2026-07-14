@@ -23,6 +23,17 @@ const mentors = [
   { name: 'Kavita Iyer', role: 'AI/ML Engineer', companyLogo: 'https://upload.wikimedia.org/wikipedia/commons/c/cd/Accenture.svg', exp: '8+ Years', avatar: kavitaImg, skills: ['TensorFlow', 'NLP', 'GenAI'], bg: '#fdf4ff' },
 ]
 
+const trainerCompanies = [
+  { name: 'TCS', logo: tcsLogo, maxHeight: '30px', maxWidth: '90px' },
+  { name: 'Infosys', logo: 'https://upload.wikimedia.org/wikipedia/commons/9/95/Infosys_logo.svg', maxHeight: '26px', maxWidth: '110px' },
+  { name: 'Wipro', logo: 'https://upload.wikimedia.org/wikipedia/commons/a/a0/Wipro_Primary_Logo_Color_RGB.svg', maxHeight: '28px', maxWidth: '90px' },
+  { name: 'Amazon', logo: 'https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg', maxHeight: '26px', maxWidth: '100px' },
+  { name: 'Cognizant', logo: cognizantLogo, maxHeight: '45px', maxWidth: '140px' },
+  { name: 'HCL', logo: hclLogo, maxHeight: '55px', maxWidth: '160px' },
+  { name: 'Accenture', logo: 'https://upload.wikimedia.org/wikipedia/commons/c/cd/Accenture.svg', maxHeight: '30px', maxWidth: '110px' },
+  { name: 'IBM', logo: 'https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg', maxHeight: '30px', maxWidth: '80px' },
+]
+
 export default function Mentors() {
   return (
     <section style={{ padding: '60px 24px', background: '#fff' }}>
@@ -55,6 +66,28 @@ export default function Mentors() {
           @media (max-width: 1024px) { .mentors-grid { grid-template-columns: repeat(2, 1fr) !important; } }
           @media (max-width: 560px) { .mentors-grid { grid-template-columns: 1fr !important; } }
         `}</style>
+
+        <div style={{ marginTop: '40px', textAlign: 'center' }}>
+          <div style={{ fontSize: '12px', letterSpacing: '2px', color: '#64748b', fontWeight: 600, textTransform: 'uppercase', marginBottom: '24px' }}>Our Trainers Come From</div>
+          <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '24px', maxWidth: '1100px', margin: '0 auto', alignItems: 'center' }}>
+            {trainerCompanies.map((c) => (
+              <div key={c.name} style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '10px 20px', border: '1.5px solid #e2e8f0', borderRadius: '12px', background: '#fff', minWidth: '120px', height: '70px' }}>
+                <img
+                  src={c.logo}
+                  alt={c.name}
+                  style={{ maxHeight: c.maxHeight || '28px', maxWidth: c.maxWidth || '100px', objectFit: 'contain', transition: 'all 0.2s' }}
+                  onMouseEnter={e => e.currentTarget.style.transform = 'scale(1.1)'}
+                  onMouseLeave={e => e.currentTarget.style.transform = 'scale(1)'}
+                  onError={e => {
+                    e.currentTarget.style.display = 'none'
+                    e.currentTarget.nextSibling.style.display = 'block'
+                  }}
+                />
+                <span style={{ display: 'none', fontSize: '13px', fontWeight: 700, color: '#0f2044' }}>{c.name}</span>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   )

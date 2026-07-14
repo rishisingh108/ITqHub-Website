@@ -51,7 +51,7 @@ export default function LoginPage() {
 
         <p style={{ textAlign: 'center', fontSize: '14px', color: '#64748b' }}>
           Don't have an account?{' '}
-          <span onClick={() => navigate('/demo')} style={{ color: '#4f46e5', fontWeight: 600, cursor: 'pointer' }}>Register Free</span>
+          <span onClick={() => navigate('/enroll')} style={{ color: '#4f46e5', fontWeight: 600, cursor: 'pointer' }}>Register Free</span>
         </p>
       </div>
     </div>

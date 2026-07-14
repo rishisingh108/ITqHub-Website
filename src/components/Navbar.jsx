@@ -19,7 +19,7 @@ export default function Navbar() {
 
         {/* Logo */}
         <Link to="/" className="icon-pop" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none', flexShrink: 0 }}>
-          <img src={logo} alt="ITqHub" style={{ height: '44px', objectFit: 'contain' }} />
+          <img src={logo} alt="ITqHub" style={{ height: '58px', objectFit: 'contain' }} />
         </Link>
 
         {/* Desktop Nav Links */}

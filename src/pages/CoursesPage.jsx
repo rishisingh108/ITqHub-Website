@@ -46,7 +46,7 @@ export default function CoursesPage() {
                   📋 Course Details
                 </button>
                 <button
-                  onClick={() => navigate('/demo')}
+                  onClick={() => navigate('/enroll')}
                   style={{ flex: 1, background: '#1a3c6e', color: '#fff', border: 'none', padding: '10px 4px', borderRadius: '24px', fontWeight: 700, fontSize: '12px', cursor: 'pointer' }}>
                   Enroll Now →
                 </button>

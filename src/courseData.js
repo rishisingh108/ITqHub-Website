@@ -19,7 +19,7 @@ export const courses = [
     tags: ['Excel & Statistics', 'Python & Pandas', 'SQL & Power BI', 'Tableau'],
     modules: [
       {
-        title: '1. Microsoft Excel',
+        title: 'Module 1: Microsoft Excel',
         topics: [
           'Introduction to Microsoft Excel',
           'Getting Familiar with Excel Interface',
@@ -31,7 +31,7 @@ export const courses = [
         ]
       },
       {
-        title: '2. Statistics',
+        title: 'Module 2: Statistics',
         topics: [
           'Descriptive Statistics — Data Types, Population & Sample',
           'Measures of Central Tendency, Spread & Shape',
@@ -44,7 +44,7 @@ export const courses = [
         ]
       },
       {
-        title: '3. Python Programming',
+        title: 'Module 3: Python Programming',
         topics: [
           'Introduction to Python & Installation',
           'Variables, Data Types & Data Structures',
@@ -54,7 +54,7 @@ export const courses = [
         ]
       },
       {
-        title: '4. Python for Data Science',
+        title: 'Module 4: Python for Data Science',
         topics: [
           'NumPy — Arrays, Indexing, Slicing & Mathematical Operations',
           'Pandas — Series, DataFrame, Merging & GroupBy',
@@ -64,7 +64,7 @@ export const courses = [
         ]
       },
       {
-        title: '5. Data Visualization',
+        title: 'Module 5: Data Visualization',
         topics: [
           'Matplotlib — Histogram, Box Plot, Scatter Plot, Bar Chart',
           'Seaborn — Bar Plot, Heatmap, Violin Plot, Pair Plot',
@@ -73,7 +73,7 @@ export const courses = [
         ]
       },
       {
-        title: '6. SQL',
+        title: 'Module 6: SQL',
         topics: [
           'Introduction to Databases, DBMS vs RDBMS',
           'Data Types, Primary Key & Foreign Key',
@@ -85,7 +85,7 @@ export const courses = [
         ]
       },
       {
-        title: '7. Power BI',
+        title: 'Module 7: Power BI',
         topics: [
           'Introduction to Power BI & Connectivity Modes',
           'Power BI Desktop & Data Transformation',
@@ -95,7 +95,7 @@ export const courses = [
         ]
       },
       {
-        title: '8. Tableau',
+        title: 'Module 8: Tableau',
         topics: [
           'Introduction to Tableau & Connections',
           'Visual Analytics & Basic Charts',
@@ -348,7 +348,7 @@ export const courses = [
     tags: ['CRM & Configuration', 'APEX Programming', 'Lightning & LWC', 'Automation & Reports'],
     modules: [
       {
-        title: 'Configuration',
+        title: 'Module 1: Configuration',
         topics: [
           'CRM Overview & Introduction to Cloud Computing',
           'Salesforce Cloud Basics',
@@ -358,7 +358,7 @@ export const courses = [
         ]
       },
       {
-        title: 'Data Modelling',
+        title: 'Module 2: Data Modelling',
         topics: [
           'Database & Records, Apps, Objects & Tabs',
           'Fields, Global Picklist & Field Dependency',
@@ -367,7 +367,7 @@ export const courses = [
         ]
       },
       {
-        title: 'UI & Security',
+        title: 'Module 3: UI & Security',
         topics: [
           'List Views, Page Layouts & Record Types',
           'Layout Sections, Compact Layouts & Search Layouts',
@@ -377,7 +377,7 @@ export const courses = [
         ]
       },
       {
-        title: 'Automation',
+        title: 'Module 4: Automation',
         topics: [
           'Duplicate Rules & Assignment Rules',
           'Workflows, Process Builder & Flows',
@@ -385,7 +385,7 @@ export const courses = [
         ]
       },
       {
-        title: 'Reports & Dashboards',
+        title: 'Module 5: Reports & Dashboards',
         topics: [
           'Report Types & Reports',
           'Dashboards & Data Management',
@@ -393,7 +393,7 @@ export const courses = [
         ]
       },
       {
-        title: 'APEX Programming',
+        title: 'Module 6: APEX Programming',
         topics: [
           'Understanding Classes & Introduction to APEX',
           'Data Types, Variables & Conditional Statements',
@@ -403,7 +403,7 @@ export const courses = [
         ]
       },
       {
-        title: 'Lightning & LWC',
+        title: 'Module 7: Lightning & LWC',
         topics: [
           'Defining Lightning Applications & Components',
           'Handling Events — Component, Application, Aura',
@@ -412,7 +412,7 @@ export const courses = [
         ]
       },
       {
-        title: 'Deployment & Interview Preparation',
+        title: 'Module 8: Deployment & Interview Preparation',
         topics: [
           'Change Sets, ANT & VS Code Deployment',
           'Mock Interviews & Interview Preparation Tips',

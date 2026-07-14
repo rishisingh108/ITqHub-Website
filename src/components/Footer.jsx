@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div style={{ marginBottom: '14px' }}>
-              <img src={logo} alt="ITqHub" style={{ height: '44px', objectFit: 'contain' }} />
+              <img src={logo} alt="ITqHub" style={{ height: '50px', objectFit: 'contain' }} />
             </div>
             <p style={{ color: 'rgba(255,255,255,.6)', fontSize: '13px', lineHeight: 1.7, marginBottom: '18px' }}>
               Empowering careers through industry-relevant IT training. Join 5000+ Working Professionals, Students, and Job Seekers who transformed their careers with ITQHub.

@@ -43,7 +43,7 @@ export default function Courses() {
                 <button onClick={() => navigate(`/courses/${c.id}`)} style={{ flex: 1, background: '#fff', color: '#1a3c6e', border: '2px solid #1a3c6e', padding: '9px 4px', borderRadius: '24px', fontWeight: 700, fontSize: '12px', cursor: 'pointer' }}>
                   📋 Course Structure
                 </button>
-                <button onClick={() => navigate('/demo')} style={{ flex: 1, background: '#1a3c6e', color: '#fff', border: '2px solid #1a3c6e', padding: '9px 4px', borderRadius: '24px', fontWeight: 700, fontSize: '12px', cursor: 'pointer' }}>
+                <button onClick={() => navigate('/enroll')} style={{ flex: 1, background: '#1a3c6e', color: '#fff', border: '2px solid #1a3c6e', padding: '9px 4px', borderRadius: '24px', fontWeight: 700, fontSize: '12px', cursor: 'pointer' }}>
                   Enroll Now →
                 </button>
               </div>

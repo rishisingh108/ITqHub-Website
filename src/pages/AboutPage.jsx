@@ -1,3 +1,5 @@
+import { Target, Compass, Lightbulb } from 'lucide-react'
+
 export default function AboutPage() {
   return (
     <div style={{ background: '#f8fafc' }}>
@@ -53,12 +55,12 @@ export default function AboutPage() {
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '24px' }}>
             {[
-              { icon: '🎯', title: 'Our Mission', color: '#3b82f6', bg: '#eff6ff', desc: 'To bridge the gap between education and industry by providing practical, job-ready IT training that empowers every student — whether a fresher, working professional, or job seeker — to achieve their career goals.' },
-              { icon: '🔭', title: 'Our Vision', color: '#8b5cf6', bg: '#f5f3ff', desc: 'To become India\'s most trusted EdTech platform, known for producing industry-ready professionals through quality education, strong mentorship, and unmatched placement support across every major IT domain.' },
-              { icon: '💡', title: 'Our Approach', color: '#10b981', bg: '#ecfdf5', desc: 'We follow a hands-on, project-based learning model with live sessions, real-world case studies, dedicated placement training, mock interviews, and 1-on-1 mentorship from currently working MNC professionals.' },
+              { icon: <Target size={26} />, title: 'Our Mission', color: '#3b82f6', bg: '#eff6ff', desc: 'To bridge the gap between education and industry by providing practical, job-ready IT training that empowers every student — whether a fresher, working professional, or job seeker — to achieve their career goals.' },
+              { icon: <Compass size={26} />, title: 'Our Vision', color: '#8b5cf6', bg: '#f5f3ff', desc: 'To become India\'s most trusted EdTech platform, known for producing industry-ready professionals through quality education, strong mentorship, and unmatched placement support across every major IT domain.' },
+              { icon: <Lightbulb size={26} />, title: 'Our Approach', color: '#10b981', bg: '#ecfdf5', desc: 'We follow a hands-on, project-based learning model with live sessions, real-world case studies, dedicated placement training, mock interviews, and 1-on-1 mentorship from currently working MNC professionals.' },
             ].map(({ icon, title, color, bg, desc }) => (
               <div key={title} style={{ background: '#fff', border: '1px solid #e2e8f0', borderRadius: '16px', padding: '30px', boxShadow: '0 2px 8px rgba(0,0,0,.04)' }}>
-                <div style={{ width: '56px', height: '56px', borderRadius: '16px', background: bg, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '28px', marginBottom: '16px' }}>{icon}</div>
+                <div style={{ width: '56px', height: '56px', borderRadius: '16px', background: bg, display: 'flex', alignItems: 'center', justifyContent: 'center', color, marginBottom: '16px' }}>{icon}</div>
                 <div style={{ fontSize: '20px', fontWeight: 700, color: '#0f2044', marginBottom: '10px' }}>{title}</div>
                 <div style={{ fontSize: '14px', color: '#64748b', lineHeight: 1.8 }}>{desc}</div>
               </div>

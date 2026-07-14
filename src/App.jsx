@@ -14,6 +14,7 @@ import Footer from './components/Footer'
 import WhatsAppButton from './components/WhatsAppButton'
 import ChatBot from './components/ChatBot'
 import Reveal from './components/Reveal'
+import ScrollToTop from './components/ScrollToTop'
 import CoursesPage from './pages/CoursesPage'
 import LoginPage from './pages/LoginPage'
 import DemoPage from './pages/DemoPage'
@@ -43,6 +44,7 @@ function Home() {
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />

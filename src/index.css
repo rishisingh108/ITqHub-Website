@@ -5,24 +5,112 @@
 }
 
 :root {
-  --blue: #1a3c6e;
-  --blue-dark: #0f2044;
-  --blue-light: #e8f0fe;
+  /* ---- Brand color tokens ---- */
+  --indigo: #4f46e5;         /* primary accent — CTAs, links, active states */
+  --indigo-dark: #4338ca;
+  --indigo-light: #eef2ff;
+  --navy: #1a3c6e;           /* secondary brand blue — badges, outlines */
+  --ink: #0b1220;            /* darkest — hero/dark-section backgrounds */
+  --ink-soft: #131c2e;       /* slightly lighter dark panel */
+  --heading: #0f2044;        /* heading text on light backgrounds */
   --text: #1e293b;
   --muted: #64748b;
   --bg: #f8fafc;
   --white: #ffffff;
+  --border: #e2e8f0;
+  --success: #10b981;
+  --success-light: #ecfdf5;
+  --amber: #f59e0b;
+
+  /* ---- Radius scale ---- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  /* ---- Shadow scale ---- */
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, .05);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, .08);
+  --shadow-lg: 0 20px 50px rgba(15, 23, 42, .16);
+
+  /* ---- Fonts ---- */
+  --font-display: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-body);
   color: var(--text);
   overflow-x: hidden;
+  background: var(--bg);
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
 }
 
 a {
   text-decoration: none;
   color: inherit;
+}
+
+/* ---------- Unified button system ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 12px 24px;
+  border-radius: var(--radius-pill);
+  border: 2px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--indigo);
+  color: #fff;
+}
+.btn-primary:hover { background: var(--indigo-dark); }
+.btn-secondary {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--border);
+}
+.btn-secondary:hover { border-color: var(--indigo); color: var(--indigo); }
+.btn-ghost-light {
+  background: transparent;
+  color: #fff;
+  border-color: rgba(255,255,255,.5);
+}
+.btn-ghost-light:hover { border-color: #fff; background: rgba(255,255,255,.08); }
+.btn-on-dark {
+  background: #fff;
+  color: var(--ink);
+}
+.btn-on-dark:hover { background: var(--indigo-light); color: var(--indigo-dark); }
+
+/* ---------- Badge / eyebrow ---------- */
+.badge {
+  display: inline-block;
+  background: var(--indigo-light);
+  color: var(--indigo);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .5px;
+  padding: 6px 16px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+/* ---------- Dark section wrapper ---------- */
+.section-dark {
+  background: var(--ink);
+  color: #fff;
 }
 
 /* Responsive Utilities */

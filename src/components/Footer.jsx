@@ -3,7 +3,7 @@ import { MapPin, Phone, Mail } from 'lucide-react'
 
 export default function Footer() {
   return (
-    <footer style={{ background: '#0a1628', padding: '50px 24px 24px' }}>
+    <footer style={{ background: 'var(--ink)', padding: '50px 24px 24px' }}>
       <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '32px', marginBottom: '40px' }}>
 
@@ -37,7 +37,7 @@ export default function Footer() {
             { title: 'Popular Courses', items: ['Data Science & ML', 'AWS Cloud', 'Full Stack MERN', 'DevOps & Kubernetes', 'Java Full Stack', 'Digital Marketing'] },
           ].map(col => (
             <div key={col.title}>
-              <h4 style={{ color: '#fff', fontSize: '14px', fontWeight: 700, marginBottom: '6px', paddingBottom: '8px', borderBottom: '2px solid #4f46e5', display: 'inline-block' }}>{col.title}</h4>
+              <h4 style={{ color: '#fff', fontSize: '14px', fontWeight: 700, marginBottom: '6px', paddingBottom: '8px', borderBottom: '2px solid var(--indigo)', display: 'inline-block' }}>{col.title}</h4>
               <ul style={{ listStyle: 'none', marginTop: '12px' }}>
                 {col.items.map(i => (
                   <li key={i} style={{ marginBottom: '8px' }}>
@@ -50,7 +50,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 style={{ color: '#fff', fontSize: '14px', fontWeight: 700, marginBottom: '6px', paddingBottom: '8px', borderBottom: '2px solid #4f46e5', display: 'inline-block' }}>Get In Touch</h4>
+            <h4 style={{ color: '#fff', fontSize: '14px', fontWeight: 700, marginBottom: '6px', paddingBottom: '8px', borderBottom: '2px solid var(--indigo)', display: 'inline-block' }}>Get In Touch</h4>
             <div style={{ marginTop: '12px' }}>
               {[
                 { icon: <MapPin size={14} />, text: '3rd Floor, Manjeera Trinity Corporate, JNTU-Hitech City Road, Kukatpally, Hyderabad – 500 072, Telangana' },
@@ -58,11 +58,11 @@ export default function Footer() {
                 { icon: <Mail size={14} />, text: 'info@itqhub.com' },
               ].map(({ icon, text }) => (
                 <div key={text} style={{ display: 'flex', gap: '10px', marginBottom: '12px', color: 'rgba(255,255,255,.7)', fontSize: '13px', alignItems: 'flex-start' }}>
-                  <span style={{ color: '#4f46e5', flexShrink: 0, marginTop: '2px' }}>{icon}</span>
+                  <span style={{ color: 'var(--indigo)', flexShrink: 0, marginTop: '2px' }}>{icon}</span>
                   <span style={{ lineHeight: 1.6 }}>{text}</span>
                 </div>
               ))}
-              <div style={{ background: 'rgba(255,255,255,.08)', borderLeft: '3px solid #4f46e5', padding: '10px 14px', borderRadius: '0 8px 8px 0', marginTop: '8px' }}>
+              <div style={{ background: 'rgba(255,255,255,.08)', borderLeft: '3px solid var(--indigo)', padding: '10px 14px', borderRadius: '0 8px 8px 0', marginTop: '8px' }}>
                 <p style={{ color: '#fff', fontWeight: 600, fontSize: '13px', marginBottom: '4px' }}>Working Hours:</p>
                 <span style={{ color: 'rgba(255,255,255,.6)', fontSize: '12px' }}>Mon – Sat: 9:00 AM – 7:00 PM</span>
               </div>

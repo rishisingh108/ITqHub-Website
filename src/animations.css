@@ -121,3 +121,28 @@
 .fade-in-up.delay-1 { animation-delay: .12s; }
 .fade-in-up.delay-2 { animation-delay: .24s; }
 .fade-in-up.delay-3 { animation-delay: .36s; }
+
+/* ---------- Infinite logo marquee ---------- */
+@keyframes marqueeScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll linear infinite;
+}
+.marquee-viewport:hover .marquee-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+}
+
+@keyframes marqueeScrollReverse {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+.marquee-track.reverse {
+  animation-name: marqueeScrollReverse;
+}

@@ -23,6 +23,7 @@ import ContactPage from './pages/ContactPage'
 import AboutPage from './pages/AboutPage'
 import CourseDetailPage from './pages/CourseDetailPage'
 import BlogPage from './pages/BlogPage'
+import ServicesPage from './pages/ServicesPage'
 
 function Home() {
   return (
@@ -56,6 +57,7 @@ function App() {
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/blog" element={<BlogPage />} />
+        <Route path="/services" element={<ServicesPage />} />
       </Routes>
       <Footer />
       <WhatsAppButton />

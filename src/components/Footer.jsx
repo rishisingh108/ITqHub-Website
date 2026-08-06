@@ -53,7 +53,7 @@ export default function Footer() {
             <h4 style={{ color: '#fff', fontSize: '14px', fontWeight: 700, marginBottom: '6px', paddingBottom: '8px', borderBottom: '2px solid var(--indigo)', display: 'inline-block' }}>Get In Touch</h4>
             <div style={{ marginTop: '12px' }}>
               {[
-                { icon: <MapPin size={14} />, text: '3rd Floor, Manjeera Trinity Corporate, JNTU-Hitech City Road, Kukatpally, Hyderabad – 500 072, Telangana' },
+                { icon: <MapPin size={14} />, text: '1st Floor, Pramani Plaza, HIG-129, Road No. 4, KPHB Phase 3, Kukatpally, Hyderabad, Telangana 500072' },
                 { icon: <Phone size={14} />, text: '+91 92814 33642' },
                 { icon: <Mail size={14} />, text: 'info@itqhub.com' },
               ].map(({ icon, text }) => (

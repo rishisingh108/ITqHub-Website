@@ -12,30 +12,46 @@ import sapLogo from '../assets/logos/sap.svg'
 import ciscoLogo from '../assets/logos/cisco.svg'
 import amexLogo from '../assets/logos/americanexpress.svg'
 import accentureLogo from '../assets/logos/accenture.svg'
+import amdLogo from '../assets/logos/amd.svg'
+import appleLogo from '../assets/logos/apple.svg'
+import autodeskLogo from '../assets/logos/autodesk.svg'
+import netflixLogo from '../assets/logos/netflix.svg'
+import nvidiaLogo from '../assets/logos/nvidia.svg'
+import uberLogo from '../assets/logos/uber.svg'
+import zohoLogo from '../assets/logos/zoho.svg'
+import googleLogo from '../assets/logos/google.svg'
+import dellLogo from '../assets/logos/dell.svg'
 import chakradharAvatar from '../assets/mentors/chakradhar.png'
-import phaniAvatar from '../assets/mentors/phani-chaganti.png'
 import jaiAvatar from '../assets/mentors/jai-yadav.png'
 import nandhiniAvatar from '../assets/mentors/nandhini-chakravarty.png'
 import shivaniAvatar from '../assets/mentors/shivani.png'
 import satyaAvatar from '../assets/mentors/satya-sai.png'
 import akanshaAvatar from '../assets/mentors/akansha.png'
 import srinivasAvatar from '../assets/mentors/srinivas-yatham.png'
+import sagarAvatar from '../assets/mentors/sagar.jpg'
+import phaniAvatar from '../assets/mentors/phani-chaganti.jpg'
+import paulAvatar from '../assets/mentors/paul.jpg'
+import venuAvatar from '../assets/mentors/venu-kankipati.webp'
+import nivasAvatar from '../assets/mentors/nivas.webp'
+import kevinAvatar from '../assets/mentors/kevin.jpg'
+import manikantaAvatar from '../assets/mentors/manikanta.jpg'
+import srikanthAvatar from '../assets/mentors/srikanth.jpg'
 
 const mentors = [
   { name: 'Chakradhar', role: 'Salesforce Consultant', company: null, avatar: chakradharAvatar, bg: '#f5f3ff' },
   { name: 'Phani Chaganti', role: 'Salesforce Consultant', company: null, avatar: phaniAvatar, bg: '#eff6ff' },
   { name: 'Jai Yadav', role: 'Salesforce Consultant', company: null, avatar: jaiAvatar, bg: '#fff7ed' },
-  { name: 'Paul', role: 'Java Developer', company: 'Infosys', companyLogo: infosysLogo, logoSize: '80px', avatar: srinivasAvatar, bg: 'var(--success-light)' },
+  { name: 'Paul', role: 'Java Developer', company: 'Infosys', companyLogo: infosysLogo, logoSize: '80px', avatar: paulAvatar, bg: 'var(--success-light)' },
   { name: 'Nandhini Chakravarty', role: 'UI/UX Designer', company: 'Capgemini', companyLogo: capgeminiLogo, logoSize: '65px', avatar: nandhiniAvatar, bg: '#fdf4ff' },
   { name: 'Shivani', role: 'Data Analyst', company: null, avatar: shivaniAvatar, bg: '#fef2f2' },
-  { name: 'Venu Kankipati', role: 'Project Manager', company: 'IBM', companyLogo: null, avatar: jaiAvatar, bg: '#eff6ff' },
-  { name: 'Nivas', role: 'Testing', company: 'TCS', companyLogo: tcsLogo, logoSize: '55px', avatar: phaniAvatar, bg: '#f0fdf4' },
-  { name: 'Kevin', role: 'Java Developer', company: 'Capgemini', companyLogo: capgeminiLogo, logoSize: '65px', avatar: chakradharAvatar, bg: '#f5f3ff' },
-  { name: 'Manikanta', role: 'Java Full Stack Developer', company: 'Accenture', companyLogo: accentureLogo, logoSize: '75px', avatar: srinivasAvatar, bg: '#fff7ed' },
+  { name: 'Venu Kankipati', role: 'Project Manager', company: 'IBM', companyLogo: null, avatar: venuAvatar, bg: '#eff6ff' },
+  { name: 'Nivas', role: 'Testing', company: 'TCS', companyLogo: tcsLogo, logoSize: '55px', avatar: nivasAvatar, bg: '#f0fdf4' },
+  { name: 'Kevin', role: 'Java Developer', company: 'Capgemini', companyLogo: capgeminiLogo, logoSize: '65px', avatar: kevinAvatar, bg: '#f5f3ff' },
+  { name: 'Manikanta', role: 'Java Full Stack Developer', company: 'Accenture', companyLogo: accentureLogo, logoSize: '75px', avatar: manikantaAvatar, bg: '#fff7ed' },
   { name: 'Satya Sai', role: 'SAP Developer', company: 'CGI', companyLogo: null, avatar: satyaAvatar, bg: 'var(--success-light)' },
   { name: 'Akansha', role: null, company: 'Wipro', companyLogo: wiproLogo, logoSize: '60px', avatar: akanshaAvatar, bg: '#fdf4ff' },
-  { name: 'Srikanth', role: 'DevOps Trainer', company: 'Deloitte', companyLogo: null, avatar: satyaAvatar, bg: '#fef2f2' },
-  { name: 'Sagar', role: 'AWS DevOps – Assistant Manager', company: null, avatar: jaiAvatar, bg: '#eff6ff' },
+  { name: 'Srikanth', role: 'DevOps Trainer', company: 'Deloitte', companyLogo: null, avatar: srikanthAvatar, bg: '#fef2f2' },
+  { name: 'Sagar', role: 'AWS DevOps – Assistant Manager', company: null, avatar: sagarAvatar, bg: '#eff6ff' },
   { name: 'Srinivas Yatham', role: 'Medical Coding QA Manager', company: 'Wipro', companyLogo: wiproLogo, logoSize: '60px', avatar: srinivasAvatar, bg: '#f0fdf4' },
 ]
 
@@ -101,8 +117,23 @@ export default function Mentors() {
                 { name: 'SAP', logo: sapLogo, showName: true },
                 { name: 'Cisco', logo: ciscoLogo, showName: true },
                 { name: 'American Express', logo: amexLogo, showName: true },
+                { name: 'AMD', logo: amdLogo, showName: true },
               ]}
               speed={34}
+              direction="left"
+            />
+            <LogoMarquee
+              items={[
+                { name: 'Apple', logo: appleLogo, showName: true },
+                { name: 'Autodesk', logo: autodeskLogo, showName: true },
+                { name: 'Netflix', logo: netflixLogo, showName: true },
+                { name: 'Nvidia', logo: nvidiaLogo, showName: true },
+                { name: 'Uber', logo: uberLogo, showName: true },
+                { name: 'Zoho', logo: zohoLogo, showName: true },
+                { name: 'Google', logo: googleLogo, showName: true },
+                { name: 'Dell', logo: dellLogo, showName: true },
+              ]}
+              speed={32}
               direction="left"
             />
           </div>

@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { Check, Star, Users, Clock, FileText, ArrowRight, ArrowUp } from 'lucide-react'
+import { Star, ArrowRight, ArrowUp, Sparkles } from 'lucide-react'
 import { courses } from '../courseData'
 import Reveal from './Reveal'
 
@@ -17,51 +17,62 @@ export default function Courses() {
   const visibleCourses = showAll ? [...featured, ...rest] : featured
 
   return (
-    <section style={{ padding: '60px 24px', background: 'var(--bg)' }} id="courses">
+    <section style={{ padding: '64px 24px', background: 'var(--bg)' }} id="courses">
       <div style={{ textAlign: 'center', maxWidth: '1200px', margin: '0 auto' }}>
-        <div className="badge">OUR PROGRAMS</div>
-        <h2 style={{ fontSize: 'clamp(28px, 5vw, 42px)', fontWeight: 800, color: 'var(--heading)', marginBottom: '14px' }}>Explore Our Top Courses</h2>
-        <p style={{ fontSize: '16px', color: 'var(--muted)', maxWidth: '600px', margin: '0 auto 40px', lineHeight: 1.7 }}>Industry-designed curriculum with hands-on projects, live sessions, and dedicated placement support.</p>
+        <div className="badge"><Sparkles size={12} style={{ marginRight: '4px' }} /> OUR PROGRAMS</div>
+        <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(28px, 5vw, 42px)', fontWeight: 800, color: 'var(--heading)', marginBottom: '14px' }}>Explore Our Top Courses</h2>
+        <p style={{ fontSize: '16px', color: 'var(--muted)', maxWidth: '600px', margin: '0 auto 44px', lineHeight: 1.7 }}>Industry-designed curriculum with hands-on projects, live sessions, and dedicated placement support.</p>
       </div>
 
-      <div className="courses-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '20px', maxWidth: '1280px', margin: '0 auto 40px' }}>
+      <div className="courses-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '24px', maxWidth: '1280px', margin: '0 auto 44px' }}>
         {visibleCourses.map((c, i) => (
           <Reveal key={c.id} delay={(i % 4) * 90}>
-          <div style={{ background: '#fff', border: '1px solid var(--border)', borderRadius: '16px', overflow: 'hidden', boxShadow: '0 2px 8px rgba(0,0,0,.04)', transition: 'transform .2s, box-shadow .2s' }}
-            onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-4px)'; e.currentTarget.style.boxShadow = '0 12px 30px rgba(0,0,0,.1)' }}
-            onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = '0 2px 8px rgba(0,0,0,.04)' }}>
+            <div
+              className="course-card"
+              onClick={() => navigate(`/courses/${c.id}`)}
+              style={{
+                background: '#fff', borderRadius: '18px', overflow: 'hidden', cursor: 'pointer',
+                border: '1px solid var(--border)', boxShadow: '0 2px 10px rgba(15,32,68,.05)',
+                transition: 'transform .25s ease, box-shadow .25s ease', display: 'flex', flexDirection: 'column', height: '100%',
+              }}
+              onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-6px)'; e.currentTarget.style.boxShadow = '0 20px 40px rgba(15,32,68,.14)' }}
+              onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = '0 2px 10px rgba(15,32,68,.05)' }}
+            >
+              {/* Image with gradient overlay + floating badges */}
+              <div style={{ position: 'relative', height: '170px', overflow: 'hidden' }}>
+                <img src={c.img} alt={c.title} loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(15,32,68,0) 40%, rgba(15,32,68,.75) 100%)' }} />
+                <span style={{ position: 'absolute', top: '12px', left: '12px', background: 'rgba(255,255,255,.95)', color: 'var(--heading)', padding: '4px 10px', borderRadius: '999px', fontSize: '10px', fontWeight: 700, letterSpacing: '.3px' }}>{c.mode}</span>
+                <span style={{ position: 'absolute', top: '12px', right: '12px', fontSize: '10px', fontWeight: 700, padding: '4px 10px', borderRadius: '999px', color: c.levelColor, background: '#fff' }}>{c.level}</span>
+                <div style={{ position: 'absolute', bottom: '10px', left: '14px', right: '14px', color: '#fff' }}>
+                  <span style={{ fontSize: '10px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px', opacity: 0.85 }}>{c.category}</span>
+                </div>
+              </div>
 
-            <div style={{ position: 'relative', height: '180px', overflow: 'hidden' }}>
-              <img src={c.img} alt={c.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-              <div style={{ position: 'absolute', inset: 0, background: 'rgba(0,0,0,0.3)' }} />
-              <span style={{ position: 'absolute', top: '12px', right: '12px', background: 'rgba(0,0,0,.6)', color: '#fff', padding: '3px 10px', borderRadius: '6px', fontSize: '11px' }}>{c.mode}</span>
-            </div>
+              <div style={{ padding: '18px', display: 'flex', flexDirection: 'column', flex: 1 }}>
+                <div style={{ fontSize: '16px', fontWeight: 700, color: 'var(--heading)', marginBottom: '8px', lineHeight: 1.35, minHeight: '44px' }}>{c.title}</div>
 
-            <div style={{ padding: '18px' }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px' }}>
-                <span style={{ fontSize: '11px', fontWeight: 700, color: 'var(--navy)', textTransform: 'uppercase', letterSpacing: '1px' }}>{c.category}</span>
-                <span style={{ fontSize: '11px', fontWeight: 600, padding: '2px 8px', borderRadius: '10px', color: c.levelColor, background: c.levelBg }}>{c.level}</span>
-              </div>
-              <div style={{ fontSize: '16px', fontWeight: 700, color: 'var(--heading)', marginBottom: '6px', lineHeight: 1.3 }}>{c.title}</div>
-              <div style={{ fontSize: '13px', color: 'var(--muted)', marginBottom: '12px', lineHeight: 1.6 }}>{c.desc.substring(0, 80)}...</div>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', marginBottom: '12px' }}>
-                {c.tags.slice(0, 2).map(t => <span key={t} style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '11px', color: 'var(--navy)', background: 'var(--indigo-light)', padding: '3px 8px', borderRadius: '6px' }}><Check size={11} /> {t}</span>)}
-              </div>
-              <div style={{ display: 'flex', gap: '12px', fontSize: '12px', color: 'var(--muted)', marginBottom: '14px' }}>
-                <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}><Star size={12} fill="var(--amber)" color="var(--amber)" /> {c.rating}</span>
-                <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}><Users size={12} /> {c.students}</span>
-                <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}><Clock size={12} /> {c.duration}</span>
-              </div>
-              <div style={{ display: 'flex', gap: '8px' }}>
-                <button onClick={() => navigate(`/courses/${c.id}`)} className="btn btn-secondary" style={{ flex: 1, padding: '9px 4px', fontSize: '12px' }}>
-                  <FileText size={13} /> Structure
-                </button>
-                <button onClick={() => navigate('/enroll')} className="btn btn-primary" style={{ flex: 1, padding: '9px 4px', fontSize: '12px' }}>
-                  Enroll Now <ArrowRight size={13} />
+                <p style={{ fontSize: '13px', color: 'var(--muted)', lineHeight: 1.6, marginBottom: '14px', minHeight: '60px' }}>
+                  {c.desc.length > 90 ? c.desc.slice(0, 90) + '…' : c.desc}
+                </p>
+
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', marginBottom: '14px' }}>
+                  {c.tags.slice(0, 2).map(t => <span key={t} style={{ fontSize: '11px', fontWeight: 600, color: 'var(--indigo-dark)', background: 'var(--indigo-light)', padding: '4px 9px', borderRadius: '999px' }}>{t}</span>)}
+                </div>
+
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '12px', color: 'var(--muted)', marginBottom: '16px', paddingTop: '12px', borderTop: '1px solid var(--bg)' }}>
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontWeight: 700, color: 'var(--heading)' }}><Star size={13} fill="var(--amber)" color="var(--amber)" /> {c.rating}</span>
+                </div>
+
+                <button
+                  onClick={(e) => { e.stopPropagation(); navigate('/enroll') }}
+                  className="btn btn-primary btn-anim"
+                  style={{ marginTop: 'auto', width: '100%', fontSize: '13px', padding: '10px' }}
+                >
+                  Enroll Now <ArrowRight size={14} />
                 </button>
               </div>
             </div>
-          </div>
           </Reveal>
         ))}
       </div>

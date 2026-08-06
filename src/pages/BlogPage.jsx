@@ -1,5 +1,15 @@
 import { useState } from 'react'
 
+const categoryImages = {
+  'Full Stack Development': 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&auto=format&fit=crop&q=80',
+  'Salesforce': 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&auto=format&fit=crop&q=80',
+  'Data Analytics': 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80',
+  'Data Science': 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&auto=format&fit=crop&q=80',
+  'Generative AI': 'https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&auto=format&fit=crop&q=80',
+  'Career Guidance': 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&auto=format&fit=crop&q=80',
+  'Interview Preparation': 'https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&auto=format&fit=crop&q=80',
+}
+
 const blogs = [
   {
     id: 1,
@@ -205,9 +215,21 @@ export default function BlogPage() {
               onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-4px)'; e.currentTarget.style.boxShadow = '0 12px 30px rgba(0,0,0,.1)' }}
               onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = '0 2px 8px rgba(0,0,0,.04)' }}>
 
-              {/* Card Top */}
-              <div style={{ background: blog.categoryBg, padding: '28px 24px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '48px' }}>
-                {blog.icon}
+              {/* Card Top — relevant topic image, falls back to the emoji tile if it fails to load */}
+              <div style={{ position: 'relative', height: '160px', overflow: 'hidden', background: blog.categoryBg }}>
+                <img
+                  src={categoryImages[blog.category]}
+                  alt={blog.category}
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+                  loading="lazy"
+                  onError={(e) => {
+                    e.currentTarget.style.display = 'none'
+                    e.currentTarget.nextSibling.style.display = 'flex'
+                  }}
+                />
+                <div style={{ display: 'none', position: 'absolute', inset: 0, alignItems: 'center', justifyContent: 'center', fontSize: '48px' }}>
+                  {blog.icon}
+                </div>
               </div>
 
               <div style={{ padding: '20px' }}>

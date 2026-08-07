@@ -1,4 +1,31 @@
 import { Target, Compass, Lightbulb } from 'lucide-react'
+import tcsLogo from '../assets/logos/tcs.png'
+import capgeminiLogo from '../assets/logos/capgemini.png'
+import techMahindraLogo from '../assets/logos/techmahindra.png'
+import hclLogo from '../assets/logos/hcl.png'
+import cognizantLogo from '../assets/logos/cognizant.png'
+import infosysLogo from '../assets/logos/infosys.svg'
+import wiproLogo from '../assets/logos/wipro.svg'
+import accentureLogo from '../assets/logos/accenture.svg'
+import swiggyLogo from '../assets/logos/swiggy.svg'
+import zomatoLogo from '../assets/logos/zomato.svg'
+
+// Amazon & IBM don't allow their mark in third-party icon sets, so these two
+// render as clean styled wordmarks instead of a broken/missing image.
+const hiringPartners = [
+  { name: 'TCS', logo: tcsLogo },
+  { name: 'Infosys', logo: infosysLogo },
+  { name: 'Wipro', logo: wiproLogo },
+  { name: 'Amazon', wordmark: true, color: '#FF9900' },
+  { name: 'Cognizant', logo: cognizantLogo },
+  { name: 'HCL', logo: hclLogo },
+  { name: 'Accenture', logo: accentureLogo },
+  { name: 'IBM', wordmark: true, color: '#0530AD' },
+  { name: 'Capgemini', logo: capgeminiLogo },
+  { name: 'Tech Mahindra', logo: techMahindraLogo },
+  { name: 'Swiggy', logo: swiggyLogo },
+  { name: 'Zomato', logo: zomatoLogo },
+]
 
 export default function AboutPage() {
   return (
@@ -77,16 +104,18 @@ export default function AboutPage() {
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '20px' }}>
           {[
-            { step: '01', title: 'Live Interactive Sessions', desc: 'Real-time classes with industry experts, Q&A, and hands-on coding practice.', icon: '🎥' },
-            { step: '02', title: 'Real-World Projects', desc: 'Work on live projects that mirror actual industry scenarios and challenges.', icon: '💻' },
-            { step: '03', title: 'Expert Mentorship', desc: '1-on-1 guidance from currently working MNC professionals throughout your journey.', icon: '👨‍🏫' },
-            { step: '04', title: 'Placement Training', desc: 'Resume building, mock interviews, aptitude training, and HR round preparation.', icon: '🏆' },
-          ].map(({ step, title, desc, icon }) => (
-            <div key={step} style={{ background: '#fff', border: '1px solid #e2e8f0', borderRadius: '16px', padding: '24px', boxShadow: '0 2px 8px rgba(0,0,0,.04)', position: 'relative' }}>
-              <div style={{ fontSize: '12px', fontWeight: 800, color: '#4f46e5', marginBottom: '12px', letterSpacing: '1px' }}>STEP {step}</div>
-              <div style={{ fontSize: '32px', marginBottom: '12px' }}>{icon}</div>
-              <div style={{ fontSize: '16px', fontWeight: 700, color: '#0f2044', marginBottom: '8px' }}>{title}</div>
-              <div style={{ fontSize: '13px', color: '#64748b', lineHeight: 1.7 }}>{desc}</div>
+            { step:'01',title:'Live Interactive Sessions',desc:'Real-time classes with industry experts, Q&A, and hands-on coding practice.',image:'/images/training/live-session.png'},
+            { step:'02',title:'Real-World Projects',desc:'Work on live projects that mirror actual industry scenarios and challenges.',image:'/images/training/real-project.png'},
+            { step:'03',title:'Expert Mentorship',desc:'1-on-1 guidance from currently working MNC professionals throughout your journey.',image:'/images/training/mentorship.png'},
+            { step:'04',title:'Placement Training',desc:'Resume building, mock interviews, aptitude training, and HR round preparation.',image:'/images/training/placement.png'},
+          ].map(({ step, title, desc, image }) => (
+            <div key={step} style={{ background:'#fff', border:'1px solid #e2e8f0', borderRadius:'16px', overflow:'hidden', boxShadow:'0 2px 8px rgba(0,0,0,.04)' }}>
+              <img src={image} alt={title} style={{width:'100%',height:'170px',objectFit:'cover'}}/>
+              <div style={{padding:'24px'}}>
+              <div style={{ fontSize:'12px',fontWeight:800,color:'#4f46e5',marginBottom:'12px',letterSpacing:'1px' }}>STEP {step}</div>
+              <div style={{ fontSize:'16px',fontWeight:700,color:'#0f2044',marginBottom:'8px' }}>{title}</div>
+              <div style={{ fontSize:'13px',color:'#64748b',lineHeight:1.7 }}>{desc}</div>
+              </div>
             </div>
           ))}
         </div>
@@ -111,8 +140,17 @@ export default function AboutPage() {
             <h2 style={{ fontSize: 'clamp(22px, 3vw, 32px)', fontWeight: 800, color: '#0f2044', marginBottom: '16px' }}>200+ Hiring Partners</h2>
             <p style={{ color: '#64748b', lineHeight: 1.8, marginBottom: '20px' }}>Our strong industry network ensures our students get placed in top companies across India and abroad.</p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
-              {['TCS', 'Infosys', 'Wipro', 'Amazon', 'Cognizant', 'HCL', 'Accenture', 'IBM', 'Capgemini', 'Tech Mahindra', 'Swiggy', 'Zomato'].map(c => (
-                <span key={c} style={{ border: '1.5px solid #e2e8f0', borderRadius: '8px', padding: '6px 14px', fontSize: '13px', fontWeight: 600, color: '#0f2044', background: '#f8fafc' }}>{c}</span>
+              {hiringPartners.map(c => (
+                <div key={c.name} style={{ display: 'flex', alignItems: 'center', gap: '8px', border: '1.5px solid #e2e8f0', borderRadius: '8px', padding: '8px 14px', background: '#f8fafc' }}>
+                  {c.wordmark ? (
+                    <span style={{ fontSize: '13px', fontWeight: 800, color: c.color }}>{c.name}</span>
+                  ) : (
+                    <>
+                      <img src={c.logo} alt={c.name} style={{ height: '18px', maxWidth: '60px', objectFit: 'contain' }} />
+                      <span style={{ fontSize: '13px', fontWeight: 600, color: '#0f2044' }}>{c.name}</span>
+                    </>
+                  )}
+                </div>
               ))}
             </div>
           </div>

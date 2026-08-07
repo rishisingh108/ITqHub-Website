@@ -86,7 +86,7 @@ export default function ContactPage() {
           <p style={{ color: '#64748b', lineHeight: 1.8, marginBottom: '32px' }}>Have questions? Our team is here to help you start your tech career journey.</p>
 
           {[
-            ['📍', 'Address', '3rd Floor, Manjeera Trinity Corporate, JNTU-Hitech City Road, Kukatpally, Hyderabad – 500 072, Telangana'],
+            ['📍', 'Address', '1st Floor, Pramani Plaza, HIG-129, Road No. 4, KPHB Phase 3, Kukatpally, Hyderabad, Telangana 500072'],
             ['📞', 'Phone', '+91 92814 33642'],
             ['✉️', 'Email', 'info@itqhub.com'],
             ['🕐', 'Working Hours', 'Mon – Sat: 9:00 AM – 7:00 PM'],

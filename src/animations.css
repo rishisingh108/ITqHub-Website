@@ -125,7 +125,7 @@
 /* ---------- Infinite logo marquee ---------- */
 @keyframes marqueeScroll {
   from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  to { transform: translateX(var(--marquee-distance, -50%)); }
 }
 .marquee-track {
   display: flex;
@@ -140,7 +140,7 @@
 }
 
 @keyframes marqueeScrollReverse {
-  from { transform: translateX(-50%); }
+  from { transform: translateX(var(--marquee-distance, -50%)); }
   to { transform: translateX(0); }
 }
 .marquee-track.reverse {

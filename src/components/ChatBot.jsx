@@ -7,7 +7,7 @@ Key facts:
 - Courses: Data Science & ML, AWS Cloud, Full Stack MERN, DevOps, Java Full Stack, Salesforce, ServiceNow, Digital Marketing, Data Analytics, Generative AI
 - Trainers: Currently working professionals from TCS, Infosys, Wipro, Amazon, Cognizant, HCL
 - Stats: 5000+ students trained, 98% placement rate, 200+ hiring partners
-- Address: 3rd Floor, Manjeera Trinity Corporate, JNTU-Hitech City Road, Kukatpally, Hyderabad – 500 072
+- Address: 1st Floor, Pramani Plaza, HIG-129, Road No. 4, KPHB Phase 3, Kukatpally, Hyderabad, Telangana 500072
 - Phone: +91 92814 33642 | Email: info@itqhub.com
 - Hours: Mon–Sat 9AM–7PM
 - Free demo available at /demo page

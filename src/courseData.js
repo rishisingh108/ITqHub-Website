@@ -14,7 +14,7 @@ export const courses = [
     rating: 4.8,
     students: '1,200',
     bg: 'linear-gradient(135deg,#1e1b4b,#3730a3)',
-    img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&auto=format&fit=crop&q=80',
+    img: 'https://images.unsplash.com/photo-1686061593213-98dad7c599b9?w=800&auto=format&fit=crop&q=80',
     desc: 'Master Excel, Python, SQL, Power BI & Tableau. Become a job-ready Data Analyst with real-world projects and placement support.',
     tags: ['Excel & Statistics', 'Python & Pandas', 'SQL & Power BI', 'Tableau'],
     modules: [

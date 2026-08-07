@@ -1,15 +1,23 @@
 /**
- * Infinite left-scrolling logo strip. Pass a flat list of { name, logo }.
- * The list is duplicated once internally so the loop is seamless —
- * always pass a reasonably long list (12+) so the repeat isn't obvious.
+ * Infinite left-scrolling logo strip. Pass a flat list of { name, logo, showName }.
+ * The list is duplicated internally so the loop is seamless, with enough copies
+ * that the track comfortably exceeds any viewport width (avoids visible gaps
+ * on large/wide screens when the source list is short).
  * speed: seconds for one full loop (lower = faster).
  */
-export default function LogoMarquee({ items, speed = 32, logoHeight = 30, direction = 'left' }) {
-  const track = [...items, ...items]
+export default function LogoMarquee({ items, speed = 30, logoHeight = 30, direction = 'left' }) {
+  // Aim for at least ~20 rendered items per copy-cycle so wide monitors
+  // never run out of content before the loop repeats.
+  const copies = Math.max(2, Math.ceil(20 / items.length))
+  const track = Array.from({ length: copies }, () => items).flat()
+  const distance = `${-100 / copies}%`
 
   return (
-    <div className="marquee-viewport" style={{ overflow: 'hidden', maskImage: 'linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%)' }}>
-      <div className={`marquee-track${direction === 'right' ? ' reverse' : ''}`} style={{ animationDuration: `${speed}s`, gap: '52px' }}>
+    <div className="marquee-viewport" style={{ overflow: 'hidden', maskImage: 'linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%)' }}>
+      <div
+        className={`marquee-track${direction === 'right' ? ' reverse' : ''}`}
+        style={{ animationDuration: `${speed}s`, gap: '44px', '--marquee-distance': distance }}
+      >
         {track.map((c, i) => (
           <div key={`${c.name}-${i}`} className="marquee-item" style={{
             display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '10px',
